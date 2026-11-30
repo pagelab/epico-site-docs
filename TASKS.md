@@ -47,7 +47,7 @@
 | 37 | `DOCS-28` | P1 | P | FAQ: reembolso automático sem agendamento até o 20º dia (Brain #41, I8, cláusula 5.5 dos termos) | concluído em 2026-11-24 (PR #19, merge `9f0d465`, produção 19/19) | decisão do owner de 2026-11-23 (Brain `31a9356`) e cláusula 5.5 dos termos |
 | 38 | `DOCS-29` | P1 | P | Guia de operação do dia a dia em Primeiros passos (headless, tempo de publicação, recursos do plugin, sobrescrita no editor, plugins e blocos permitidos) | concluído em 2026-11-30 (PR #26, merge `a7cef9b`, produção 19/19) | ordem direta do owner de 2026-11-30 |
 | 39 | `DOCS-30` | P1 | P | Tutoriais de Ofertas (`/painel-epico-site/ofertas/`) e da Caixa flutuante (`/editar-seu-site/caixa-flutuante/`) com passo a passo de criar, personalizar e inserir | concluído em 2026-11-30 (PR #28, merge `302e936`, produção 19/19) | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
-| 40 | `DOCS-31` | P1 | P | Atualizar os guias do painel do plugin 2.0.19 para o 2.2.15 (SEO, Blog, Recursos, Identidade visual, Publicação, Gerenciamento, Captura, Cabeçalho e rodapé, Suporte) | conteúdo pronto em 2026-11-30, `npm run verify` exit 0, aguardando PR e deploy | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
+| 40 | `DOCS-31` | P1 | P | Atualizar os guias do painel do plugin 2.0.19 para o 2.2.15 (SEO, Blog, Recursos, Identidade visual, Publicação, Gerenciamento, Captura, Cabeçalho e rodapé, Suporte) | concluído em 2026-11-30 (PR #30, merge `66e72bb`, produção 19/19) | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
 
 ## Critérios por task
 
@@ -2467,4 +2467,7 @@ o lado do acervo: o vocabulário de cada guia e o índice versão 2.
   aviso de Adicionar plugin e a Aparência na busca.
 - Matriz em `docs/qa-painel-tutoriais-2026-11-30.md`, proveniência em
   `docs/provenance.md`. Âncoras novas conferidas no dist.
-- `npm run verify` exit 0.
+- `npm run verify` exit 0. PR #30 integrado por ordem do owner (merge
+  `66e72bb`). Produção serve `66e72bb` pelo Workers Builds, e
+  `probe-production.mjs` passa 19/19 num checkout limpo do mesmo commit. As
+  dez páginas alteradas respondem 200 com as seções novas.

@@ -660,12 +660,12 @@ não têm tutorial próprio no painel, e os guias do painel ainda citam o plugin
 ao vivo com todas as seções e no índice. Fora daqui: a Área de Clientes pode acrescentar
 `offers` ao `DocsSite::PANEL_PAGES`.
 
-**DOCS-31 (30/11/2026, ordem direta do owner):** guias do painel atualizados do plugin
-2.0.19 para o 2.2.15 (`bc9dc8e`), com matriz em `docs/qa-painel-tutoriais-2026-11-30.md` e
-`npm run verify` exit 0 no branch `claude/docs-31-painel-2-2-15`. Próxima ação concreta:
-integrar o PR por ordem do owner e conferir as páginas alteradas com `probe-production.mjs`
-19/19 num checkout limpo do commit servido. Fora daqui: a sessão do kit pode acrescentar as
-âncoras novas ao mapa `tutorial-links.php`.
+**DOCS-31 concluído (30/11/2026, ordem direta do owner):** guias do painel atualizados do
+plugin 2.0.19 para o 2.2.15 (`bc9dc8e`), com matriz em `docs/qa-painel-tutoriais-2026-11-30.md`.
+PR #30 integrado (merge `66e72bb`), produção serve `66e72bb` e `probe-production.mjs` passa
+19/19 num checkout limpo do mesmo commit. As dez páginas alteradas estão ao vivo com as seções
+novas. Fora daqui: a sessão do kit pode acrescentar as âncoras novas ao mapa
+`tutorial-links.php`.
 
 Fila corrente:
 
