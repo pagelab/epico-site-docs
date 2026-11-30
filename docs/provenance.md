@@ -44,6 +44,7 @@ texto voltado ao cliente. Nada além disso é reescrito sem registro.
 | (sem origem) | n/a | [`painel-epico-site/suporte-e-licenca`](../src/content/docs/painel-epico-site/suporte-e-licenca.md) | `DOCS-09` | conteúdo novo em 2026-09-15 |
 | (sem origem) | n/a | [`painel-epico-site/seo-do-site`](../src/content/docs/painel-epico-site/seo-do-site.md) | `DOCS-20` | conteúdo novo em 2026-11-05 |
 | (sem origem) | n/a | [`painel-epico-site/cabecalho-e-rodape`](../src/content/docs/painel-epico-site/cabecalho-e-rodape.md) | `DOCS-20` | conteúdo novo em 2026-11-05 |
+| (sem origem) | n/a | [`primeiros-passos/operacao-do-dia-a-dia`](../src/content/docs/primeiros-passos/operacao-do-dia-a-dia.md) | `DOCS-29` | conteúdo novo em 2026-11-30 |
 
 O slug de `01-entenda-o-novo-formato.md` perdeu a palavra "novo" porque slugs
 publicados são permanentes e não carregam referência temporal. O prefixo
@@ -128,3 +129,15 @@ descrições do painel, catálogo pt_BR e docblocks. Dois artigos novos (aba SEO
 e tela Cabeçalho e rodapé) e oito guias revistos. A matriz de lacunas e os
 limites da conferência ficam em `qa-painel-tutoriais-2026-11-05.md`. Nada foi
 escrito no repositório do kit a partir deste acervo.
+
+## Guia de operação do dia a dia (DOCS-29)
+
+O guia `primeiros-passos/operacao-do-dia-a-dia` foi escrito em 2026-11-30
+contra o plugin 2.2.15 do kit epico-base, fonte Git
+`bc9dc8e1ff20690364c8813dc7e2c6e6ae2770c1` com árvore limpa: menu e tipos de
+conteúdo do painel (`wp/includes/offers/`, `wp/modules/lead-generation/`),
+curadoria do editor (`wp/includes/editor-curation.php` e
+`wp/assets/admin/js/editor-group.js`), projeção estática dos blocos core
+(`core/src/lib/projection/core-transform.ts`) e rótulos pt_BR de
+`wp/languages/epico-base-pt_BR.po`. Nada foi escrito no repositório do kit a
+partir deste acervo.
