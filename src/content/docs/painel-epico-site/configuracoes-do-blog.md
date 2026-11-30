@@ -1,9 +1,9 @@
 ---
 title: Configure a listagem do blog
-description: Como operar a aba Blog do painel Épico Site, com o título e a descrição da listagem, a quantidade de posts por página, o modelo da página principal, a barra lateral, os posts populares, a cor do título e o carregamento contínuo.
+description: Como operar a aba Blog do painel Épico Site, com a abertura Padrão ou Hero, o título e a descrição da listagem, a cor e a imagem do cabeçalho, os posts por página, o modelo da página principal, a barra lateral, os posts populares e o carregamento contínuo.
 topic: painel-epico-site
 draft: false
-lastReviewed: 2026-11-05
+lastReviewed: 2026-11-30
 keywords:
   - "blog"
   - "título do blog"
@@ -31,6 +31,10 @@ keywords:
   - "mais lidos"
   - "carregamento contínuo"
   - "rolagem infinita"
+  - "abertura do blog"
+  - "Hero do blog"
+  - "banner do blog"
+  - "capa do blog"
 sidebar:
   order: 3.5
 ---
@@ -48,10 +52,63 @@ endereço de blog e não muda quais artigos são publicados. Para conferir o
 conteúdo que entra no site, veja
 [Controle o que o site publica](/painel-epico-site/publicacao-do-site/).
 
+## Abertura do blog
+
+O campo **Abertura do blog** escolhe o que abre a primeira página do blog:
+
+- **Padrão** é a opção de fábrica. A página abre com o título e a descrição
+  da listagem, sobre a cor e a imagem de fundo escolhidas nesta aba.
+- **Hero** troca essa abertura, só na primeira página, por uma seção Hero
+  completa, com título, subtítulo, mídia, botões e outros elementos. As
+  páginas seguintes da listagem continuam com a abertura Padrão.
+
+Com **Padrão**, a aba mostra os campos de título, descrição, cor e imagem do
+cabeçalho, descritos nas próximas seções. Com **Hero**, esses campos saem de
+vista e aparece o botão **Editar Hero da abertura**, com a data da última
+edição ou **Ainda não editado**. Só administradores editam a abertura.
+
+### Monte o Hero da abertura
+
+1. Em **Abertura do blog**, escolha **Hero**.
+2. Clique em **Editar Hero da abertura**. O editor abre com um único bloco
+   Hero, fixo no lugar. Se houver alterações não salvas no painel, o
+   WordPress pergunta antes de sair.
+3. Com o bloco selecionado, preencha os campos na barra lateral, nas abas
+   **Texto**, **Mídia**, **Ações**, **Layout** e **Design**.
+4. Salve o Hero.
+5. Se o blog ainda estiver com a abertura Padrão, o editor avisa e oferece
+   o botão **Ativar Hero no blog**. Clique nele para trocar a abertura.
+6. Aguarde a publicação do site, que leva alguns minutos, e abra o blog para
+   conferir.
+
+Se você salvar o painel com **Hero** escolhido antes de editar e salvar o
+Hero, o painel avisa **Edite e salve o Hero antes de ativá-lo como abertura
+do blog** e o blog continua com a abertura Padrão.
+
+No bloco Hero:
+
+- **Texto** tem o **Título**, o **Subtítulo** e a **Tag do título**. Negrito,
+  itálico e sublinhado ganham estilo próprio no título. O **Selo de
+  comunicado** acrescenta um selo com texto e link acima do título.
+- **Mídia** mostra uma imagem, um mockup ou um vídeo do YouTube ou em MP4,
+  com texto alternativo e legenda. **Ocultar mídia no celular** tira a mídia
+  das telas pequenas.
+- **Ações** reúne até seis elementos reordenáveis, um de cada tipo:
+  **Botões de CTA**, **Prova social**, **Formulário de cadastro**, **Bloco de
+  números**, **Banner de download** e **Grade de recursos**.
+- **Layout** escolhe entre **Centralizado** e **Dividido (texto +
+  mídia/formulário)**, além da largura, da proporção e do deslocamento da
+  mídia.
+- **Design** tem a **Imagem de fundo**, o **Layout em caixa** e o **Papel
+  visual**, com as mesmas cores dos outros blocos do site.
+
+O título da listagem continua valendo nas páginas seguintes, na aba do
+navegador e na busca, mesmo com o Hero na primeira página.
+
 ## Título e descrição da listagem
 
-Os dois textos aparecem na abertura da listagem principal do blog, em todos os
-modelos, e nas páginas seguintes da listagem. Eles não mudam os títulos dos
+Os dois textos aparecem na abertura Padrão da listagem principal do blog, em
+todos os modelos, e nas páginas seguintes da listagem. Eles não mudam os títulos dos
 posts nem os textos das categorias, tags ou autores.
 
 ### Título principal da listagem
@@ -187,6 +244,13 @@ do texto do cabeçalho do blog, coberta por uma camada escura que facilita a
 leitura. Posição, tamanho, repetição e fixação funcionam como na imagem de
 fundo do cabeçalho dos artigos. Com **Sem cor de fundo**, a imagem não tem
 efeito.
+
+- **Cor de sobreposição** troca a camada escura por uma cor sua. Vazio mantém
+  a camada escura padrão. Baixe a opacidade a zero para mostrar a imagem sem
+  sobreposição.
+- **Remoção seletiva** oculta a imagem e a sobreposição em telas menores.
+  **Tablet e mobile** vale para tablets e celulares, e **Mobile** só para
+  celulares. O padrão é **Nenhum**.
 
 ## Carregamento contínuo de posts
 

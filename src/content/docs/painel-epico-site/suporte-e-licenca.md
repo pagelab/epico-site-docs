@@ -3,7 +3,7 @@ title: Use o suporte e ative a licença do plugin
 description: Como usar a aba Suporte do painel Épico Site e ativar a chave de licença que libera os avisos de atualização do plugin e do tema.
 topic: painel-epico-site
 draft: false
-lastReviewed: 2026-10-02
+lastReviewed: 2026-11-30
 keywords:
   - "ativar licença"
   - "activate license"
@@ -50,15 +50,15 @@ problemas causados por plugins de terceiros.
 
 ### Tutoriais
 
-O botão **Acessar os tutoriais** leva à base de conhecimento da área do
-cliente. Este acervo público de tutoriais que você está lendo cobre a
-operação do painel e o ciclo de publicação do site.
+O botão **Acessar os tutoriais** abre este acervo público de tutoriais, que
+cobre a operação do painel e o ciclo de publicação do site.
 
 ### Serviços adicionais
 
 Para o que está fora do produto, como identidade visual, personalização de
 layout e recuperação de acesso, a seção traz os serviços adicionais com
-prazos e preços na área do cliente. Você também pode fazer as próprias
+prazos e preços na área do cliente. O botão **Obtenha ajuda para o seu
+site** leva direto à lista. Você também pode fazer as próprias
 configurações seguindo os tutoriais, e a contratação é opcional.
 
 ## Licença do plugin e do tema

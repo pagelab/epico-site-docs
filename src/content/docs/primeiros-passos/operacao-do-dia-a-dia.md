@@ -112,6 +112,10 @@ para um post ou uma página específicos. Na lateral do editor:
 - **Código extra** recebe CSS e JavaScript que valem só para aquele
   endereço. Veja
   [Adicione código personalizado ao site](/painel-epico-site/codigo-extra/).
+- **Aparência na busca** define o título, a descrição e a imagem daquele
+  conteúdo nos buscadores e no compartilhamento, e pode ocultá-lo do Google.
+  Veja
+  [Aparência na busca de cada conteúdo](/painel-epico-site/seo-do-site/#aparência-na-busca-de-cada-conteúdo).
 - **Comentários** seguem a decisão de discussão de cada post, como no
   WordPress de sempre.
 
@@ -129,6 +133,11 @@ construtores de páginas, sliders, formulários, pop-ups, galerias, botões de
 chat, cache e otimização. Instalados, eles podem até aparecer no WordPress,
 mas não chegam à página que o visitante vê. Alguns ainda deixam o painel
 mais lento ou entram em conflito com o kit.
+
+Por isso, ao abrir **Plugins → Adicionar plugin**, o WordPress mostra antes
+um aviso que explica essa limitação. O botão **Quero instalar plugins mesmo
+assim** libera a tela durante a sessão do navegador. A instalação continua
+permitida, e o aviso serve só para a decisão ser consciente.
 
 O kit já cobre as funções mais comuns de um site de conteúdo, como captura
 de leads, pop-up, chat, consentimento, compartilhamento, SEO e integrações

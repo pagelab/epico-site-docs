@@ -1,9 +1,9 @@
 ---
 title: Aplique a identidade visual do site
-description: Como operar a aba Identidade visual do painel Épico Site, com cores da marca, tipografia, logotipo, ícone do site e animações.
+description: Como operar a aba Identidade visual do painel Épico Site, com cores da marca, tipografia, logotipo e ícone do site.
 topic: painel-epico-site
 draft: false
-lastReviewed: 2026-11-05
+lastReviewed: 2026-11-30
 keywords:
   - "cores"
   - "cor"
@@ -38,7 +38,7 @@ sidebar:
 ---
 
 A aba **Identidade visual** define a aparência global do site publicado:
-cores, fontes, logotipo, ícone e animações. As escolhas desta aba são
+cores, fontes, logotipo e ícone. As escolhas desta aba são
 aplicadas ao site inteiro, e o visitante vê exatamente o que você configurar
 depois que o site é publicado de novo.
 
@@ -166,10 +166,19 @@ Salve e aguarde a publicação para ver o resultado no site.
 - **Ícone do site** é a marca pequena da aba do navegador e da tela de
   início do celular. É um elemento diferente do logotipo. Envie um PNG, JPEG
   ou WebP quadrado com pelo menos 512 pixels de cada lado. Imagens que não
-  são quadradas são recortadas pelo centro.
-- **Ativar animações** liga microanimações, efeitos de hover e transições
-  suaves. Vem ligado por padrão. A preferência de reduzir movimento do aparelho
-  continua sendo respeitada.
+  são quadradas são recortadas pelo centro. É o mesmo ícone de
+  **Configurações → Geral** do WordPress, então trocar num lugar troca no
+  outro.
+
+Se o ícone escolhido não servir, por exemplo por ter menos de 512 pixels num
+lado ou por estar num formato não aceito, o site é publicado sem ícone até
+você escolher outra imagem. O motivo aparece em **Verificações**, na aba
+Publicação. Uma edição na biblioteca de mídia que deixaria o ícone menor que
+o mínimo não é salva.
+
+As animações e transições do site seguem a preferência de cada visitante.
+Quem pede para reduzir movimento no aparelho recebe o site sem elas, e não
+há um interruptor no painel para isso.
 
 ## Quando a alteração aparece no site
 

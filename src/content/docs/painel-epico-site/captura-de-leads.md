@@ -3,7 +3,7 @@ title: Capture leads no conteúdo, no pop-up e no chat
 description: Como configurar a captura automática no artigo, a captura na barra lateral do blog, o pop-up e o chat, com proteção contra robôs e confirmação de envio.
 topic: painel-epico-site
 draft: false
-lastReviewed: 2026-11-05
+lastReviewed: 2026-11-30
 keywords:
   - "leads"
   - "captura"
@@ -60,8 +60,14 @@ sinal anônimo de conclusão é guardado, nunca os valores do formulário. Vem
 desligado. No RD Station, só o modo **Chave de API** confirma a entrega.
 **Código de monitoramento** não ativa essa ocultação.
 
+Com uma **Página de agradecimento** escolhida na aba Recursos, os
+formulários de captura levam o inscrito até ela, no lugar da mensagem ou do
+redirecionamento desta seção. Só o redirecionamento próprio do formulário do
+rodapé vale antes dela. Veja
+[Página de agradecimento](/painel-epico-site/recursos-do-site/#página-de-agradecimento).
+
 Quando existe uma isca associada à captura, a entrega dela prevalece sobre o
-redirecionamento geral. Veja
+redirecionamento geral e sobre a página de agradecimento. Veja
 [Entrega da isca digital](/painel-epico-site/iscas-e-notificacoes/#entrega-da-isca-digital).
 
 ## Proteção contra robôs

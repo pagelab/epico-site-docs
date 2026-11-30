@@ -44,18 +44,20 @@ administrador do site.
 
 O painel reúne as configurações em abas laterais, nesta ordem:
 
-1. **Identidade visual** define cores, tipografia, logotipo, ícone do site e
-   animações. Veja
+1. **Identidade visual** define cores, tipografia, logotipo e ícone do site.
+   Veja
    [Aplique a identidade visual do site](/painel-epico-site/identidade-visual/).
 2. **Publicação** controla o endereço público do site e qual conteúdo é
-   publicado. Veja [Controle o que o site publica](/painel-epico-site/publicacao-do-site/).
-3. **Blog** define os textos, o modelo e a aparência da listagem dos artigos. Veja
+   publicado, e mostra as verificações que podem impedir uma publicação. Veja [Controle o que o site publica](/painel-epico-site/publicacao-do-site/).
+3. **Blog** define a abertura, os textos, o modelo e a aparência da listagem
+   dos artigos. Veja
    [Configure a listagem do blog](/painel-epico-site/configuracoes-do-blog/).
 4. **Recursos** liga e desliga recursos do site e blocos do editor, e monta
-   a página de contato. Veja
+   as páginas de contato e de agradecimento. Veja
    [Ative e desative recursos do site](/painel-epico-site/recursos-do-site/).
-5. **SEO** diz aos buscadores quem está por trás do site, com o tipo de
-   identidade, o nome público e as redes sociais oficiais. Veja
+5. **SEO** diz aos buscadores quem está por trás do site, inclusive os dados
+   de um negócio local, e define o modelo do título, a imagem padrão de
+   compartilhamento e os textos da página inicial. Veja
    [Defina a identidade do site para os buscadores](/painel-epico-site/seo-do-site/).
 6. **Geração de leads** configura a captura de contatos por formulário,
    pop-up e chat. Veja
@@ -68,8 +70,9 @@ O painel reúne as configurações em abas laterais, nesta ordem:
    [Peça consentimento e cuide da privacidade](/painel-epico-site/privacidade-e-consentimento/).
 9. **Código extra** recebe CSS e JavaScript personalizados do site. Veja
    [Adicione código personalizado ao site](/painel-epico-site/codigo-extra/).
-10. **Gerenciamento** reúne backup, exclusão de dados, bloqueio da instalação
-   e ocultação do site nos buscadores.
+10. **Gerenciamento** reúne backup, exclusão de dados, bloqueio da instalação,
+   operação por assistentes de IA, atualização automática do plugin e
+   ocultação do site nos buscadores.
    Veja [Gerencie dados, segurança e backup do plugin](/painel-epico-site/gerenciamento/).
 11. **Suporte** encaminha para os canais de ajuda da área do cliente. Veja
    [Use o suporte e ative a licença do plugin](/painel-epico-site/suporte-e-licenca/).

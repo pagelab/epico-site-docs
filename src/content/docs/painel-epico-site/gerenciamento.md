@@ -1,9 +1,9 @@
 ---
 title: Gerencie dados, segurança e backup do plugin
-description: Como operar a aba Gerenciamento do painel Épico Site, com exclusão de dados na desinstalação, bloqueio da instalação WordPress, ocultação do site publicado nos buscadores e backup das configurações.
+description: Como operar a aba Gerenciamento do painel Épico Site, com exclusão de dados na desinstalação, bloqueio da instalação WordPress, operação por assistentes de IA, atualização automática do plugin, ocultação do site publicado nos buscadores e backup das configurações.
 topic: painel-epico-site
 draft: false
-lastReviewed: 2026-11-05
+lastReviewed: 2026-11-30
 keywords:
   - "backup"
   - "cópia de segurança"
@@ -25,6 +25,11 @@ keywords:
   - "ocultar dos buscadores"
   - "robots.txt"
   - "site em construção"
+  - "atualização automática"
+  - "auto update"
+  - "atualizar plugin"
+  - "assistente de IA"
+  - "inteligência artificial"
 sidebar:
   order: 11
 ---
@@ -64,6 +69,34 @@ login ou autenticação em duas etapas, que continuam sendo tarefas de plugins
 dedicados.
 
 O efeito é imediato no WordPress, sem depender da publicação do site.
+
+## Operar por assistentes de IA
+
+O interruptor **Operar por assistentes de IA** vem desligado. Ligado, um
+assistente de IA conectado a este site pode ler o conteúdo e alterar uma
+lista fechada de ajustes do painel. Por enquanto, a lista tem as cores da
+marca e a tipografia.
+
+- Toda alteração feita pelo assistente fica registrada e pode ser desfeita.
+- O assistente não publica nada por conta própria.
+- Desligado, nenhuma dessas operações existe no site.
+
+Deixe desligado se você não usa um assistente de IA para cuidar do site.
+
+## Atualizar este plugin automaticamente
+
+O interruptor **Atualizar este plugin automaticamente** vem ligado. Com ele,
+o WordPress instala sozinho as novas versões do plugin Épico Site, e só
+quando a versão oferecida é assinada e verificada.
+
+Algumas hospedagens desligam as atualizações automáticas do site inteiro.
+Nesse caso, o plugin religa as atualizações só para si e o painel avisa **O
+seu host desliga as atualizações automáticas**. O núcleo do WordPress, os
+temas, as traduções e os outros plugins continuam seguindo a hospedagem.
+
+Se o arquivo `wp-config.php` desliga as atualizações automáticas, o plugin
+respeita essa decisão e o painel avisa. Nesse caso, e também com o
+interruptor desligado, atualize em **Painel → Atualizações** do WordPress.
 
 ## Ocultar o site publicado dos buscadores
 
