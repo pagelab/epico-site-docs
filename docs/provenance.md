@@ -156,3 +156,17 @@ referência). Caixa flutuante: `wp/assets/admin/js/editor-group.js`,
 `ui/epico-base/src/styles/prose.css` (largura e fronteira de 768 px). Rótulos
 pt_BR de `wp/languages/epico-base-pt_BR.po`. Nada foi escrito no repositório
 do kit a partir deste acervo.
+
+## Atualização para o plugin 2.2.15 (DOCS-31)
+
+Os guias do painel revistos no `DOCS-20` contra o plugin 2.0.19 foram
+atualizados em 2026-11-30 para o plugin 2.2.15 do kit epico-base, fonte Git
+`bc9dc8e1ff20690364c8813dc7e2c6e6ae2770c1` com árvore limpa. A conferência
+cobriu o intervalo `e696503b..bc9dc8e1` por definições reais de campos em
+WordPress/pt_BR (52 caixas Meta Box e os 34 campos da lateral do editor), pela
+diferença dos catálogos pt_BR e pelos docblocks. Guias alterados: SEO, Blog,
+Recursos, Identidade visual, Publicação, Gerenciamento, Captura de leads,
+Cabeçalho e rodapé, Suporte e licença, a introdução do painel e o guia do dia
+a dia. A matriz de mudanças e os limites ficam em
+`qa-painel-tutoriais-2026-11-30.md`. Nada foi escrito no repositório do kit a
+partir deste acervo.

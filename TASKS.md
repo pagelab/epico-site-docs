@@ -47,6 +47,7 @@
 | 37 | `DOCS-28` | P1 | P | FAQ: reembolso automático sem agendamento até o 20º dia (Brain #41, I8, cláusula 5.5 dos termos) | concluído em 2026-11-24 (PR #19, merge `9f0d465`, produção 19/19) | decisão do owner de 2026-11-23 (Brain `31a9356`) e cláusula 5.5 dos termos |
 | 38 | `DOCS-29` | P1 | P | Guia de operação do dia a dia em Primeiros passos (headless, tempo de publicação, recursos do plugin, sobrescrita no editor, plugins e blocos permitidos) | concluído em 2026-11-30 (PR #26, merge `a7cef9b`, produção 19/19) | ordem direta do owner de 2026-11-30 |
 | 39 | `DOCS-30` | P1 | P | Tutoriais de Ofertas (`/painel-epico-site/ofertas/`) e da Caixa flutuante (`/editar-seu-site/caixa-flutuante/`) com passo a passo de criar, personalizar e inserir | concluído em 2026-11-30 (PR #28, merge `302e936`, produção 19/19) | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
+| 40 | `DOCS-31` | P1 | P | Atualizar os guias do painel do plugin 2.0.19 para o 2.2.15 (SEO, Blog, Recursos, Identidade visual, Publicação, Gerenciamento, Captura, Cabeçalho e rodapé, Suporte) | conteúdo pronto em 2026-11-30, `npm run verify` exit 0, aguardando PR e deploy | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
 
 ## Critérios por task
 
@@ -2443,3 +2444,27 @@ o lado do acervo: o vocabulário de cada guia e o índice versão 2.
   (sitemap com 35 URLs e `search-index.json` com 34 entradas, 20.186 bytes,
   1:1 com o dist). As duas páginas respondem 200 com todas as seções, estão
   no índice e recebem links do guia do dia a dia e das duas introduções.
+
+## Checkpoint de 2026-11-30: DOCS-31 (painel no plugin 2.2.15)
+
+- Ordem direta do owner: atualizar os guias do painel para o plugin 2.2.15.
+- Fonte: kit epico-base, commit `bc9dc8e1ff20690364c8813dc7e2c6e6ae2770c1`,
+  árvore limpa, intervalo `e696503b..bc9dc8e1` (352 commits). Definições
+  reais lidas no WordPress local do kit em pt_BR, somente leitura, mais a
+  diferença dos catálogos pt_BR (220 textos novos, 11 removidos).
+- SEO: Negócio local, Padrões do site, Página inicial, Aparência na busca em
+  posts, páginas, categorias e tags.
+- Blog: Abertura do blog (Padrão ou Hero) e imagem do cabeçalho com cor de
+  sobreposição e remoção seletiva.
+- Recursos: remover metadados em páginas, cor e imagem do cabeçalho por
+  conteúdo, áudio personalizado na leitura em voz alta, Modo Zen, Loja
+  online no contato e Página de agradecimento. Captura e rodapé registram
+  que a página de agradecimento passa à frente do desfecho global.
+- Identidade visual sem o interruptor Ativar animações e com o
+  comportamento do ícone inválido. Publicação com Verificações. Gerenciamento
+  com assistentes de IA e atualização automática. Cabeçalho com cor por
+  grupo de submenu. Suporte com os links novos. Guia do dia a dia com o
+  aviso de Adicionar plugin e a Aparência na busca.
+- Matriz em `docs/qa-painel-tutoriais-2026-11-30.md`, proveniência em
+  `docs/provenance.md`. Âncoras novas conferidas no dist.
+- `npm run verify` exit 0.

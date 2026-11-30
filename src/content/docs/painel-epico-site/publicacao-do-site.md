@@ -3,7 +3,7 @@ title: Controle o que o site publica
 description: Como operar a aba Publicação do painel Épico Site, com endereço público, política de publicação, listas de conteúdo e o estado da publicação.
 topic: painel-epico-site
 draft: false
-lastReviewed: 2026-10-02
+lastReviewed: 2026-11-30
 keywords:
   - "publicação"
   - "publish"
@@ -77,6 +77,30 @@ No editor de cada página ou post, a caixa **Publicação do site** mostra o
 resultado efetivo daquele conteúdo: se entra no site, se fica de fora e por
 quê. Com o endereço público preenchido, a caixa também traz o link
 **Ver no site** para conferir a página publicada.
+
+## Verificações de publicação
+
+Antes de cada publicação, o painel confere os pontos que mais costumam
+impedir o site de ser atualizado. O resultado fica no card **Verificações**,
+na aba Publicação, logo acima do estado da publicação. Cada item traz um
+selo e, quando dá para resolver no painel, um botão que leva ao lugar certo.
+
+- **Impede a publicação** marca um problema que faria a publicação falhar.
+  Enquanto ele existir, o painel nem inicia a publicação, para não gastar uma
+  tentativa à toa. É o caso de um cabeçalho ou rodapé com erro, resolvido
+  abrindo a parte em **Cabeçalho e rodapé** e salvando de novo.
+- **Aviso** marca algo que não impede a publicação, mas muda o resultado.
+  Por exemplo, um ícone do site que não serve e sai do site até ser trocado,
+  uma oferta publicada que está incompleta e não aparece, ou o endereço
+  público ainda vazio.
+
+Em sites na Hostinger, o card também avisa quando a CDN da Hostinger, na
+frente do WordPress, pode barrar a publicação. A orientação é desativar essa
+CDN no painel da Hostinger, já que o site público é servido pela Cloudflare,
+ou baixar o nível de segurança dela para Low.
+
+Quando uma publicação não começa por causa de uma verificação, o editor de
+conteúdo mostra o primeiro motivo e o botão **Ver verificações**.
 
 ## Estado da publicação
 

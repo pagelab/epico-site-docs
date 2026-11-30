@@ -3,7 +3,7 @@ title: Monte o cabeçalho e o rodapé do site
 description: Como usar a tela Cabeçalho e rodapé do menu Épico Site para escolher a estrutura, editar menu, botões, logo e cores, decidir onde cada parte aparece e importar um menu do WordPress.
 topic: painel-epico-site
 draft: false
-lastReviewed: 2026-11-05
+lastReviewed: 2026-11-30
 keywords:
   - "cabeçalho"
   - "header"
@@ -149,7 +149,9 @@ superior. Um campo vazio fica oculto.
   e voltar assim que ele rola para cima. Vem desmarcado.
 - **Menu principal** lista os itens do menu. Cada item tem texto, destino,
   ícone e uma **Imagem do submenu** opcional, e pode ter até três **Grupos do
-  submenu**, cada um com **Título do grupo** e até seis links.
+  submenu**, cada um com **Título do grupo**, até seis links e uma **Cor de
+  fundo do submenu** própria. A cor usa os mesmos papéis visuais do
+  cabeçalho, e textos e ícones acompanham automaticamente.
 - **Agrupar submenus sob os itens** abre cada submenu logo abaixo do seu
   item, em vez de um painel que ocupa toda a largura da tela.
 - **Redes sociais** lista os perfis exibidos, com **Rede social** e endereço.
@@ -220,7 +222,8 @@ O rodapé tem as abas **Texto**, **Ações**, **Mídia** e **Design**.
   [Entrega da isca digital](/painel-epico-site/iscas-e-notificacoes/#entrega-da-isca-digital).
 - **Endereço após a inscrição** é opcional. Abre uma página do site, como
   `/obrigado/`, ou um endereço externo depois de uma inscrição bem-sucedida.
-  Vazio segue as configurações da aba Geração de leads.
+  Vazio leva à página de agradecimento da aba Recursos, se houver uma, e
+  senão segue as configurações da aba Geração de leads.
 - **Ícone do botão** e **Estilo do botão** ajustam o botão de envio.
 - **Links do rodapé** lista os links. Nas estruturas com colunas, cada
   coluna é um menu com **Título do menu**, até quatro menus com até seis

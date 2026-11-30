@@ -1,9 +1,9 @@
 ---
 title: Ative e desative recursos do site
-description: Como operar a aba Recursos do painel Épico Site, organizada em quatro sub-abas, com estrutura do post, recursos de leitura, compartilhamento, comentários, modo escuro, vídeo flutuante, página de contato, transição entre páginas e blocos do editor.
+description: Como operar a aba Recursos do painel Épico Site, organizada em quatro sub-abas, com estrutura do post, leitura em voz alta, compartilhamento, comentários, modo escuro, vídeo flutuante, páginas de contato e de agradecimento, transição entre páginas e blocos do editor.
 topic: painel-epico-site
 draft: false
-lastReviewed: 2026-11-05
+lastReviewed: 2026-11-30
 keywords:
   - "recursos"
   - "features"
@@ -38,6 +38,11 @@ keywords:
   - "picture in picture"
   - "transição entre páginas"
   - "modelo Post"
+  - "página de agradecimento"
+  - "página de obrigado"
+  - "narração"
+  - "áudio do post"
+  - "loja online"
 sidebar:
   order: 4
 ---
@@ -92,15 +97,18 @@ valem para todos os posts, e a maioria vem ligada por padrão:
   metadados se arrumam no topo: **Imagem no topo**, **Texto primeiro**,
   **Lado a lado** ou **Sobreposto**.
 - **Imagem de fundo do cabeçalho** é uma imagem opcional para o fundo do
-  cabeçalho, com posição, tamanho, repetição e fixação. Ela não fica visível
-  quando a imagem destacada do artigo já é posicionada como fundo do
-  cabeçalho.
+  cabeçalho, com posição, tamanho, repetição e fixação. Um véu escuro por
+  cima mantém o texto legível, e a cor de fundo escolhida aparece enquanto a
+  imagem carrega. Ela não fica visível quando a imagem destacada do artigo já
+  é posicionada como fundo do cabeçalho. Cada post e página pode usar a
+  própria imagem no menu **Épico Site** do editor.
 - **Cor de fundo do cabeçalho** pinta a faixa do título nos layouts que têm
   faixa, **Imagem no topo**, **Texto primeiro** e **Lado a lado**. As opções
   são as cores
   principal, secundária e terciária da aba Identidade visual, ou **Sem cor de
-  fundo** (transparente). O texto da faixa se ajusta sozinho para continuar
-  legível.
+  fundo** (transparente). O padrão é a cor principal. O texto da faixa se
+  ajusta sozinho para continuar legível. Cada conteúdo pode escolher outra
+  cor no menu **Épico Site** do editor.
 - **Capitular no início do post** amplia a primeira letra do primeiro
   parágrafo, com a fonte de destaque e a cor da marca. Vem desligada.
 - **Utilizar modelo padrão de posts em páginas** faz do modelo Post, com o
@@ -110,6 +118,10 @@ valem para todos os posts, e a maioria vem ligada por padrão:
   **Desativado** em **Utilizar o modelo Post nesta página**. A página fica sem
   o cabeçalho do artigo. Uma página que escolheu o modelo **Posts** no menu
   de modelos do WordPress sempre usa o modelo Post.
+- **Remover metadados do post em páginas** tira a barra de metadados (autor,
+  datas e tempo de leitura) do cabeçalho das páginas que usam o modelo Post.
+  O cabeçalho fecha com um espaço padrão abaixo do título. Os posts mantêm os
+  metadados. Vem desligado.
 
 ### Recursos adicionais
 
@@ -137,7 +149,20 @@ O interruptor **Ler posts em voz alta** ativa um botão de áudio que lê o
 conteúdo do post em português, usando a voz do próprio navegador. Vem ligado
 por padrão. Em navegadores sem voz em português compatível, o controle
 simplesmente não aparece. O campo **Rótulo de botão** muda o texto do botão,
-cujo padrão é "Ouvir este artigo".
+cujo padrão é "Ouvir este artigo". A voz lê o conteúdo do post e ignora
+blocos de código.
+
+Em cada post, a seção **Leitura em voz alta** do menu **Épico Site** do
+editor tem o campo **Neste post**, com quatro opções:
+
+- **Padrão do painel** segue o interruptor da aba Recursos.
+- **Ativado** e **Desativado** ligam ou desligam a leitura só naquele post.
+  Desative em posts cujo conteúdo não combina com narração.
+- **Áudio personalizado** publica uma narração gravada. Escolha o arquivo em
+  **Arquivo da narração**, em MP3, M4A, OGG ou WAV, com até 24 MB. O post
+  ganha um player próprio antes do texto, nas cores da marca, no lugar da
+  voz do aparelho. Enquanto nenhum arquivo for escolhido, vale a voz do
+  aparelho.
 
 ### Visualização de posts
 
@@ -269,7 +294,7 @@ modelo Posts. Todos vêm desligados por padrão:
   interruptor ligado, **Retirar os controles** escolhe entre **Após
   inatividade** e **Ativando manualmente**. A primeira opção, que é o padrão,
   retira os controles depois de 4 segundos sem mouse, rolagem ou teclado e
-  os devolve no primeiro movimento. Na segunda, o leitor abre **Ajustes de
+  só os devolve quando o visitante rola a página para cima. Na segunda, o leitor abre **Ajustes de
   leitura** e liga **Modo sem distrações**. Para oferecer essa opção manual,
   ligue também **Painel de Ajustes**. O painel continua acessível para
   desligar o modo, e a captura dentro do texto permanece no fluxo da leitura.
@@ -355,8 +380,9 @@ dependam do servidor da sua hospedagem, veja
   o formulário fica centralizado.
 - **Dados de contato** lista as informações exibidas. Cada item tem um
   **Título** e um **Tipo de informação**: **E-mail**, **Telefone**,
-  **Endereço** ou **Redes sociais**. O tipo Redes sociais não tem campo
-  próprio. Ele mostra as redes do usuário escolhido na aba SEO. Veja
+  **Endereço**, **Loja online** ou **Redes sociais**. **Loja online** recebe
+  o **Link da loja**, para quem vende em outra plataforma. O tipo Redes
+  sociais não tem campo próprio. Ele mostra as redes do usuário escolhido na aba SEO. Veja
   [Defina a identidade do site para os buscadores](/painel-epico-site/seo-do-site/).
   Com **Ninguém** escolhido na aba SEO, o item não aparece.
 - **Exibir mapa** mostra um mapa do OpenStreetMap abaixo do formulário e das
@@ -365,6 +391,34 @@ dependam do servidor da sua hospedagem, veja
   consentimento.
 - **Local do mapa** posiciona o marcador. Busque o endereço ou arraste o
   marcador até o local. O ponto inicial é Brasília.
+
+No editor da página escolhida como contato, o menu **Épico Site** oferece só
+a **Cor de fundo do cabeçalho**, a **Imagem de fundo do cabeçalho** e a
+aparência na busca. Elas valem para a faixa de largura total do contato. As
+demais opções de estrutura do post não se aplicam a essa página.
+
+### Página de agradecimento
+
+O campo **Página de agradecimento** escolhe uma página publicada para
+confirmar duas ações do visitante: a inscrição pelos formulários de captura e
+a mensagem enviada pela página de contato. Logo depois que o formulário é
+aceito, o visitante é levado até ela. Como no contato, a página empresta só o
+título e o endereço, e o conteúdo escrito nela não aparece no site.
+
+Com uma página escolhida, o grupo **Textos por origem** permite uma linha
+para cada origem, **Página de contato** ou **Formulários**. Cada linha tem:
+
+- **Título**, **Descrição** e **Texto do botão**, que leva de volta ao site.
+- **Imagem**, em SVG ou formato comum, exibida no topo. Vazia, aparece um
+  visto animado na cor de destaque do site.
+- **Redes sociais**, que mostra os links do usuário escolhido na aba SEO.
+
+Uma origem sem linha usa o texto padrão, como "Obrigado por se inscrever!"
+para os formulários e "Mensagem enviada" para o contato.
+
+A página de agradecimento passa à frente do desfecho escolhido na aba
+Geração de leads. Veja
+[O que acontece depois do envio](/painel-epico-site/captura-de-leads/#o-que-acontece-depois-do-envio).
 
 ### Listagens de posts
 
@@ -385,8 +439,8 @@ padrão.
 O interruptor **Transição suave entre páginas** acrescenta uma passagem suave
 quando o visitante navega de uma página do site para outra, nos navegadores
 compatíveis. Nos demais, a navegação segue normal. A transição respeita a
-preferência do visitante por movimento reduzido e a opção **Ativar
-animações** da aba Identidade visual. Vem desligado.
+preferência do visitante por reduzir movimento, definida no aparelho. Vem
+desligado.
 
 ## Módulos
 
