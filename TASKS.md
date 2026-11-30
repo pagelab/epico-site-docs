@@ -46,7 +46,7 @@
 | 36 | `DOCS-27` | P1 | P | FAQ: respostas do owner de 23/11 (preço e serviços, custo do site final, plugin específico, templates) | concluído em 2026-11-24 (PR #21, merge `94fbe8a`, produção 19/19) | respostas do owner de 2026-11-23 (Brain #44) |
 | 37 | `DOCS-28` | P1 | P | FAQ: reembolso automático sem agendamento até o 20º dia (Brain #41, I8, cláusula 5.5 dos termos) | concluído em 2026-11-24 (PR #19, merge `9f0d465`, produção 19/19) | decisão do owner de 2026-11-23 (Brain `31a9356`) e cláusula 5.5 dos termos |
 | 38 | `DOCS-29` | P1 | P | Guia de operação do dia a dia em Primeiros passos (headless, tempo de publicação, recursos do plugin, sobrescrita no editor, plugins e blocos permitidos) | concluído em 2026-11-30 (PR #26, merge `a7cef9b`, produção 19/19) | ordem direta do owner de 2026-11-30 |
-| 39 | `DOCS-30` | P1 | P | Tutoriais de Ofertas (`/painel-epico-site/ofertas/`) e da Caixa flutuante (`/editar-seu-site/caixa-flutuante/`) com passo a passo de criar, personalizar e inserir | conteúdo pronto em 2026-11-30, `npm run verify` exit 0 (367 testes, 36 páginas), aguardando PR e deploy | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
+| 39 | `DOCS-30` | P1 | P | Tutoriais de Ofertas (`/painel-epico-site/ofertas/`) e da Caixa flutuante (`/editar-seu-site/caixa-flutuante/`) com passo a passo de criar, personalizar e inserir | concluído em 2026-11-30 (PR #28, merge `302e936`, produção 19/19) | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
 
 ## Critérios por task
 
@@ -2436,4 +2436,10 @@ o lado do acervo: o vocabulário de cada guia e o índice versão 2.
   da Área de Clientes.
 - Links a partir do guia do dia a dia, da introdução do painel e da
   introdução de Editar seu site. Proveniência em `docs/provenance.md`.
-- `npm run verify` exit 0 (367 testes, 36 páginas).
+- `npm run verify` exit 0 (367 testes, 36 páginas). PR #28 integrado por
+  ordem do owner (merge `302e936`, que também fecha o PR #27 do registro do
+  DOCS-29). Produção serve `302e936` pelo Workers Builds, e
+  `probe-production.mjs` passa 19/19 num checkout limpo do mesmo commit
+  (sitemap com 35 URLs e `search-index.json` com 34 entradas, 20.186 bytes,
+  1:1 com o dist). As duas páginas respondem 200 com todas as seções, estão
+  no índice e recebem links do guia do dia a dia e das duas introduções.
