@@ -45,6 +45,8 @@ texto voltado ao cliente. Nada além disso é reescrito sem registro.
 | (sem origem) | n/a | [`painel-epico-site/seo-do-site`](../src/content/docs/painel-epico-site/seo-do-site.md) | `DOCS-20` | conteúdo novo em 2026-11-05 |
 | (sem origem) | n/a | [`painel-epico-site/cabecalho-e-rodape`](../src/content/docs/painel-epico-site/cabecalho-e-rodape.md) | `DOCS-20` | conteúdo novo em 2026-11-05 |
 | (sem origem) | n/a | [`primeiros-passos/operacao-do-dia-a-dia`](../src/content/docs/primeiros-passos/operacao-do-dia-a-dia.md) | `DOCS-29` | conteúdo novo em 2026-11-30 |
+| (sem origem) | n/a | [`painel-epico-site/ofertas`](../src/content/docs/painel-epico-site/ofertas.md) | `DOCS-30` | conteúdo novo em 2026-11-30 |
+| (sem origem) | n/a | [`editar-seu-site/caixa-flutuante`](../src/content/docs/editar-seu-site/caixa-flutuante.md) | `DOCS-30` | conteúdo novo em 2026-11-30 |
 
 O slug de `01-entenda-o-novo-formato.md` perdeu a palavra "novo" porque slugs
 publicados são permanentes e não carregam referência temporal. O prefixo
@@ -141,3 +143,16 @@ curadoria do editor (`wp/includes/editor-curation.php` e
 (`core/src/lib/projection/core-transform.ts`) e rótulos pt_BR de
 `wp/languages/epico-base-pt_BR.po`. Nada foi escrito no repositório do kit a
 partir deste acervo.
+
+## Ofertas e caixa flutuante (DOCS-30)
+
+Os guias `painel-epico-site/ofertas` e `editar-seu-site/caixa-flutuante` foram
+escritos em 2026-11-30 contra a mesma fonte do `DOCS-29` (plugin 2.2.15,
+commit `bc9dc8e1ff20690364c8813dc7e2c6e6ae2770c1`, árvore limpa). Ofertas:
+`wp/includes/offers/` (registro, travas de uso, coluna Em uso, contrato de
+campos em `dto-contract.json`) e `wp/offers/` (bloco raiz e bloco de
+referência). Caixa flutuante: `wp/assets/admin/js/editor-group.js`,
+`wp/includes/editor-curation.php` (conteúdo e controles do Grupo) e
+`ui/epico-base/src/styles/prose.css` (largura e fronteira de 768 px). Rótulos
+pt_BR de `wp/languages/epico-base-pt_BR.po`. Nada foi escrito no repositório
+do kit a partir deste acervo.

@@ -3,7 +3,7 @@ title: Conheça o painel Épico Site
 description: Onde encontrar o painel do seu site no WordPress, o que cada seção controla e como as alterações chegam ao site publicado.
 topic: painel-epico-site
 draft: false
-lastReviewed: 2026-11-05
+lastReviewed: 2026-11-30
 keywords:
   - "painel"
   - "dashboard"
@@ -78,6 +78,10 @@ Fora das abas, o menu **Épico Site** traz a tela **Cabeçalho e rodapé**, onde
 você escolhe a estrutura, o menu, os botões e o logo dessas partes e decide
 em quais páginas cada uma aparece. Veja
 [Monte o cabeçalho e o rodapé do site](/painel-epico-site/cabecalho-e-rodape/).
+
+A tela **Ofertas** guarda cartões de chamada reutilizáveis para produtos,
+serviços ou materiais, que você insere em posts e páginas com o bloco
+**Oferta**. Veja [Crie ofertas e mostre nos posts](/painel-epico-site/ofertas/).
 
 O menu também traz o submenu **Licença**, que
 ativa a chave de atualizações do plugin e do tema, e as telas

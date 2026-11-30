@@ -19,8 +19,6 @@ keywords:
   - "blocos permitidos"
   - "blocos do editor"
   - "o que posso publicar"
-  - "ofertas"
-  - "caixa flutuante"
   - "daily use"
   - "uso diario"
 sidebar:
@@ -86,7 +84,8 @@ lateral do WordPress, marcado com o ícone de foguete:
   [Monte o cabeçalho e o rodapé do site](/painel-epico-site/cabecalho-e-rodape/).
 - **Ofertas** guarda chamadas reutilizáveis para um produto, serviço ou
   material, com título, descrição, imagem e até dois botões. Você edita a
-  oferta uma vez e todo post que a exibe muda junto.
+  oferta uma vez e todo post que a exibe muda junto. Veja
+  [Crie ofertas e mostre nos posts](/painel-epico-site/ofertas/).
 - **Todos os leads** reúne os contatos capturados pelos formulários, pelo
   pop-up e pelo chat, com exportação. Veja
   [Acompanhe e exporte os seus leads](/painel-epico-site/gerencie-os-leads/).
@@ -161,10 +160,12 @@ Nos posts, você conta com:
   grupo cria uma caixa com fundo e aceita parágrafo, título, imagem e lista.
 - **Caixa flutuante:** uma caixa com imagem, título e lista que fica ao lado
   do texto, à esquerda ou à direita. Procure **Caixa flutuante (esquerda)**
-  ou **Caixa flutuante (direita)** no inseridor de blocos.
+  ou **Caixa flutuante (direita)** no inseridor de blocos. Veja
+  [Destaque informações com a caixa flutuante](/editar-seu-site/caixa-flutuante/).
 - **Oferta:** o bloco **Oferta** exibe uma das ofertas publicadas no menu
   **Épico Site → Ofertas**. Escolha a oferta na lateral do editor. O
-  conteúdo dela é editado no próprio registro da oferta, e não no post.
+  conteúdo dela é editado no próprio registro da oferta, e não no post. Veja
+  [Crie ofertas e mostre nos posts](/painel-epico-site/ofertas/).
 - **Blocos de post:** Autoria, Breadcrumbs, Post Meta, Redes Sociais e
   Tópicos. Eles vêm desligados e são ativados na sub-aba **Módulos** da aba
   Recursos.

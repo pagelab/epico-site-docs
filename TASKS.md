@@ -46,6 +46,7 @@
 | 36 | `DOCS-27` | P1 | P | FAQ: respostas do owner de 23/11 (preço e serviços, custo do site final, plugin específico, templates) | concluído em 2026-11-24 (PR #21, merge `94fbe8a`, produção 19/19) | respostas do owner de 2026-11-23 (Brain #44) |
 | 37 | `DOCS-28` | P1 | P | FAQ: reembolso automático sem agendamento até o 20º dia (Brain #41, I8, cláusula 5.5 dos termos) | concluído em 2026-11-24 (PR #19, merge `9f0d465`, produção 19/19) | decisão do owner de 2026-11-23 (Brain `31a9356`) e cláusula 5.5 dos termos |
 | 38 | `DOCS-29` | P1 | P | Guia de operação do dia a dia em Primeiros passos (headless, tempo de publicação, recursos do plugin, sobrescrita no editor, plugins e blocos permitidos) | concluído em 2026-11-30 (PR #26, merge `a7cef9b`, produção 19/19) | ordem direta do owner de 2026-11-30 |
+| 39 | `DOCS-30` | P1 | P | Tutoriais de Ofertas (`/painel-epico-site/ofertas/`) e da Caixa flutuante (`/editar-seu-site/caixa-flutuante/`) com passo a passo de criar, personalizar e inserir | conteúdo pronto em 2026-11-30, `npm run verify` exit 0 (367 testes, 36 páginas), aguardando PR e deploy | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
 
 ## Critérios por task
 
@@ -2415,3 +2416,24 @@ o lado do acervo: o vocabulário de cada guia e o índice versão 2.
   commit (sitemap com 33 URLs e `search-index.json` com 32 entradas, 18.934
   bytes, 1:1 com o dist). A página responde 200 com as sete seções, a
   introdução de Primeiros passos traz o link e o índice tem a entrada.
+
+## Checkpoint de 2026-11-30: DOCS-30 (Ofertas e Caixa flutuante)
+
+- Ordem direta do owner: dois tutoriais, com passo a passo de criar,
+  personalizar e inserir no post.
+- `/painel-epico-site/ofertas/` (ordem 7.5): quem cria e quem insere, as
+  quatro abas da oferta (Texto, Mídia, Ações, Design) com limites e campos
+  obrigatórios do contrato, o bloco Oferta (só em posts e páginas, direto no
+  corpo, Largura ampla), avisos do editor, coluna Em uso e a trava que impede
+  tirar do site uma oferta em uso.
+- `/editar-seu-site/caixa-flutuante/` (ordem 3): inserir pelas variações
+  esquerda e direita, conteúdo fixo (parágrafo, título, imagem e lista),
+  troca de lado e de cores, largura fixa a partir de 768 px e coluna cheia
+  abaixo disso, Desagrupar.
+- Ofertas ficou na área do painel por ser uma tela do menu Épico Site. O
+  mapa fechado `DocsSite::PANEL_PAGES` da Área de Clientes não tem a entrada
+  nova. Isso não quebra a sonda do painel, e a inclusão é decisão da sessão
+  da Área de Clientes.
+- Links a partir do guia do dia a dia, da introdução do painel e da
+  introdução de Editar seu site. Proveniência em `docs/provenance.md`.
+- `npm run verify` exit 0 (367 testes, 36 páginas).

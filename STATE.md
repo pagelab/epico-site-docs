@@ -653,6 +653,13 @@ próprio; (2) cache longo das fontes, que exigiria nomes versionados.
 sete seções e entrada no índice. Lacunas vistas: o menu **Ofertas** e a **Caixa flutuante**
 não têm tutorial próprio no painel, e os guias do painel ainda citam o plugin 2.0.19.
 
+**DOCS-30 (30/11/2026, ordem direta do owner):** tutoriais `/painel-epico-site/ofertas/` e
+`/editar-seu-site/caixa-flutuante/`, contra o plugin 2.2.15 (`bc9dc8e`), com `npm run verify`
+exit 0 (367 testes, 36 páginas) no branch `claude/docs-30-ofertas-caixa-flutuante`. Próxima
+ação concreta: integrar o PR por ordem do owner e conferir as duas páginas com
+`probe-production.mjs` 19/19 num checkout limpo do commit servido. Fora daqui: a Área de
+Clientes pode acrescentar `offers` ao `DocsSite::PANEL_PAGES`.
+
 Fila corrente:
 
 Próxima ação deste acervo: decidir a área e o slug de um tutorial público para
