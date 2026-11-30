@@ -646,14 +646,12 @@ próprio; (2) cache longo das fontes, que exigiria nomes versionados.
    novo da trilha D. A falta na data marcada (cláusula 5.6) segue fora do FAQ, como antes da
    I8, e só entra por decisão do owner.
 
-**DOCS-29 (30/11/2026, ordem direta do owner):** guia
+**DOCS-29 concluído (30/11/2026, ordem direta do owner):** guia
 `/primeiros-passos/operacao-do-dia-a-dia/` escrito contra o plugin 2.2.15 do kit
-(`bc9dc8e`), com `npm run verify` exit 0 (367 testes, 34 páginas) no branch
-`claude/site-operation-guide-455c55`. Próxima ação concreta: abrir PR para o `main`, integrar
-por ordem do owner e conferir `/primeiros-passos/operacao-do-dia-a-dia/` com
-`probe-production.mjs` 19/19 num checkout limpo do commit servido. Lacunas vistas: o menu
-**Ofertas** e a **Caixa flutuante** não têm tutorial próprio no painel, e os guias do painel
-ainda citam o plugin 2.0.19.
+(`bc9dc8e`). PR #26 integrado (merge `a7cef9b`), produção serve `a7cef9b` e
+`probe-production.mjs` passa 19/19 num checkout limpo do mesmo commit. Página ao vivo com as
+sete seções e entrada no índice. Lacunas vistas: o menu **Ofertas** e a **Caixa flutuante**
+não têm tutorial próprio no painel, e os guias do painel ainda citam o plugin 2.0.19.
 
 Fila corrente:
 
