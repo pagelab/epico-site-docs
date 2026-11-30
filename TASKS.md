@@ -45,6 +45,7 @@
 | 35 | `DOCS-26` | P1 | P | FAQ: agendamento depois da compra, pela Área de Clientes (Brain #41, Emenda I8) | concluído em 2026-11-23 (PR #17, merge `021a9fa`, produção 16/16) | Emenda I8 do owner (2026-11-22) e cláusula 5 dos termos |
 | 36 | `DOCS-27` | P1 | P | FAQ: respostas do owner de 23/11 (preço e serviços, custo do site final, plugin específico, templates) | concluído em 2026-11-24 (PR #21, merge `94fbe8a`, produção 19/19) | respostas do owner de 2026-11-23 (Brain #44) |
 | 37 | `DOCS-28` | P1 | P | FAQ: reembolso automático sem agendamento até o 20º dia (Brain #41, I8, cláusula 5.5 dos termos) | concluído em 2026-11-24 (PR #19, merge `9f0d465`, produção 19/19) | decisão do owner de 2026-11-23 (Brain `31a9356`) e cláusula 5.5 dos termos |
+| 38 | `DOCS-29` | P1 | P | Guia de operação do dia a dia em Primeiros passos (headless, tempo de publicação, recursos do plugin, sobrescrita no editor, plugins e blocos permitidos) | conteúdo pronto em 2026-11-30, `npm run verify` exit 0 (367 testes, 34 páginas), aguardando PR e deploy | ordem direta do owner de 2026-11-30 |
 
 ## Critérios por task
 
@@ -2390,3 +2391,23 @@ o lado do acervo: o vocabulário de cada guia e o índice versão 2.
   o reembolso automático de passagem, e as duas respostas ficam coerentes.
 - Fora do escopo: a falta na data marcada (cláusula 5.6, uma remarcação
   automática e depois reembolso) segue sem menção no FAQ, como antes da I8.
+
+## Checkpoint de 2026-11-30: DOCS-29 (operação do dia a dia)
+
+- Ordem direta do owner: guia simplificado de operação em Primeiros passos.
+  Slug permanente `/primeiros-passos/operacao-do-dia-a-dia/`, ordem 3 na
+  sidebar, com link a partir da introdução da área.
+- Conteúdo: WordPress nos bastidores e site estático na Cloudflare,
+  publicação que leva alguns minutos com a versão anterior no ar, todas as
+  entradas do menu Épico Site (Configurações, Cabeçalho e rodapé, Ofertas,
+  Todos os leads, Todas as iscas e Licença), link para o painel e sobrescrita
+  por conteúdo no editor (Padrão do painel, Ativado, Desativado, Código extra
+  e comentários), plugins que não funcionam no modelo com encaminhamento ao
+  suporte, e blocos permitidos nos posts com a lógica da projeção estática
+  (Oferta, Caixa flutuante, grupo e blocos de post).
+- Fonte: plugin 2.2.15 do kit epico-base, commit
+  `bc9dc8e1ff20690364c8813dc7e2c6e6ae2770c1`, registrado em
+  `docs/provenance.md`. O menu **Ofertas** e a **Caixa flutuante** não tinham
+  menção no acervo até aqui. Nenhum tutorial dedicado foi criado para eles.
+- `npm run verify` exit 0 (367 testes, 34 páginas). Publicação depende de PR
+  e merge no `main`.
