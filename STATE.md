@@ -677,13 +677,15 @@ para o advisory high GHSA-37g9-w4hg-h9qr. PR #32 integrado por ordem do owner (m
 do mesmo commit. A página responde 200 com `id="imagem-do-banner"`. Fora daqui: a sonda do
 `tutorial-links.php` do kit já pode passar contra o acervo publicado.
 
-**DOCS-33 pronto (07/12/2026, decisão do owner):** o guia de anúncios deixa de falar das
-redes (AdSense, Google Ad Manager, Taboola, Outbrain, MGID), que não aparecem para ninguém
-antes de prontas, e cobre só Banner próprio e Link de afiliado, com prontidão **Pronto** e
-**Campos a corrigir**. `adsense` voltou às lacunas do teste adversarial. O PR #33 já tinha
-levado ao ar o campo Formato, a prévia e o Destino (merge `08079bb`, produção 19/19).
-`npm run verify` exit 0. **Próxima ação:** integrar o PR do `DOCS-33` e conferir em produção
-que `/painel-epico-site/anuncios/` não cita mais as redes e mantém `id="imagem-do-banner"`.
+**DOCS-33 concluído (07/12/2026, decisão do owner):** o guia de anúncios deixou de falar
+das redes (AdSense, Google Ad Manager, Taboola, Outbrain, MGID), que não aparecem para
+ninguém antes de prontas, e cobre só Banner próprio e Link de afiliado, com prontidão
+**Pronto** e **Campos a corrigir**. `adsense` voltou às lacunas do teste adversarial. Antes,
+o PR #33 levou ao ar o campo Formato, a prévia e o Destino (merge `08079bb`, produção 19/19).
+PR #34 integrado por ordem do owner (merge `afc8736`), produção serve `afc8736` e
+`probe-production.mjs` passa 19/19 num checkout limpo do mesmo commit. A página responde 200
+com `id="imagem-do-banner"` e sem as redes. Quando o plugin lançar o Formato, a prévia e o
+Destino, conferir se o aviso de próxima versão do guia pode sair.
 
 Fila corrente:
 
