@@ -63,24 +63,31 @@ Para trazê-lo de volta, desmarque o campo.
 Use este tipo para uma peça que você mesmo criou, como a divulgação de um
 produto, curso ou parceiro.
 
-O campo **Formato** chega na próxima versão do plugin. Até lá, o Banner
-próprio não pede o formato, mas vale seguir os tamanhos de
+O campo **Formato**, a prévia da imagem e o campo **Destino** descritos aqui
+chegam na próxima versão do plugin. Na versão 2.4.6, o Banner próprio não pede
+o formato, e o destino do clique fica no campo **Link**, que aceita só
+endereços com `https://`. Vale seguir os tamanhos de
 [Imagem do banner](#imagem-do-banner) desde já.
 
 - **Formato** é o tamanho da peça e vem antes da imagem. É obrigatório e
   tem seis opções: Billboard 970 × 250, Large Leaderboard 970 × 90,
   Leaderboard 728 × 90, Large Rectangle 336 × 280, Medium Rectangle 300 × 250
-  e Half Page 300 × 600. A descrição do campo diz qual usar em cada área, como
-  em [Imagem do banner](#imagem-do-banner).
+  e Half Page 300 × 600. Passe o mouse no ícone de ajuda (?) ao lado de
+  **Formato** para ver qual usar em cada área. Abaixo do campo, o link **Veja
+  o guia completo das imagens de anúncio** traz para a seção
+  [Imagem do banner](#imagem-do-banner).
 - **Imagem** é a peça principal. Ela precisa ter a mesma proporção do
-  formato e pelo menos o tamanho dele.
+  formato e pelo menos o tamanho dele. Depois de escolher a imagem, o painel
+  mostra uma prévia com a largura e a proporção do formato.
 - **Imagem para celular** é opcional e só aparece nos formatos largos
   (970 × 250, 970 × 90 e 728 × 90), que não cabem no celular. Ela substitui a
   principal em telas estreitas. Nos retângulos esse campo não existe.
 - **Texto alternativo** descreve a imagem para leitores de tela e
   buscadores, com até 160 caracteres.
-- **Link** é o endereço de destino do clique e precisa começar com
-  `https://`.
+- **Destino** é para onde o clique leva. Pode ser uma página do próprio
+  site, começando com `/`, como `/curso`, ou um endereço completo, começando
+  com `https://`. Um endereço com `http://` deixa o anúncio com **Campos a
+  corrigir** e fora do site.
 - **Link patrocinado** marca o link como patrocinado, como pedem os
   buscadores para links pagos.
 
@@ -144,6 +151,12 @@ segue a mesma regra, com pelo menos 320 × 100 px ou 320 × 50 px.
 
 Se a proporção estiver errada ou a imagem for menor que o formato, o anúncio
 fica com **Campos a corrigir** e o painel diz o motivo.
+
+A prévia ajuda a conferir antes de salvar. Depois de escolher a imagem, o
+painel mostra a peça inteira numa caixa com a largura e a proporção do
+formato, por exemplo 728 × 90. Se aparecerem faixas em volta da imagem, a
+proporção está errada e a imagem precisa ser refeita. A imagem para celular
+aparece na prévia com 320 px de largura.
 
 Na lista de anúncios, o tamanho aparece ao lado do tipo, por exemplo
 **Banner próprio (300 × 250)**.

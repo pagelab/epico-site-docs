@@ -2518,3 +2518,10 @@ o lado do acervo: o vocabulário de cada guia e o índice versão 2.
   largos e o tamanho na lista, e avisa que o campo chega na próxima versão.
   Large Leaderboard 970 × 90 entrou na linha do topo e final. Título e âncora
   `#imagem-do-banner` mantidos.
+- Segunda rodada de QA do owner (commit `b60c9758` do kit, também na próxima
+  versão): a orientação por área do campo Formato foi para o ícone de ajuda,
+  com o link "Veja o guia completo das imagens de anúncio" abaixo do campo,
+  a prévia da imagem com a proporção do formato (faixas indicam proporção
+  errada, celular com 320 px) e o campo **Destino** no lugar de Link
+  (página do site com `/` ou endereço com `https://`, `http://` deixa o
+  anúncio com "Campos a corrigir"). O aviso de próxima versão cita os três.
