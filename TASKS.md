@@ -50,6 +50,7 @@
 | 40 | `DOCS-31` | P1 | P | Atualizar os guias do painel do plugin 2.0.19 para o 2.2.15 (SEO, Blog, Recursos, Identidade visual, Publicação, Gerenciamento, Captura, Cabeçalho e rodapé, Suporte) | concluído em 2026-11-30 (PR #30, merge `66e72bb`, produção 19/19) | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
 | 41 | `DOCS-32` | P1 | P | Guia do cadastro de anúncios do plugin 2.4.6 (`/painel-epico-site/anuncios/`, seção "Imagem do banner" com âncora fixa `#imagem-do-banner` usada pelo plugin) | concluído em 2026-12-07 (PR #32, merge `25abe94`, produção 19/19) | pedido direto do owner de 2026-12-07 (QA do plugin 2.4.6) |
 | 42 | `DOCS-33` | P1 | P | Guia de anúncios sem as redes de anúncios (AdSense, Google Ad Manager, Taboola, Outbrain, MGID), que não aparecem para ninguém antes de prontas | concluído em 2026-12-07 (PR #34, merge `afc8736`, produção 19/19) | decisão do owner de 2026-12-07, via sessão do kit |
+| 43 | `DOCS-34` | P1 | P | Guia de anúncios: corrigir o aviso de versão do Destino (na 2.4.6 o campo já se chama Destino e aceita `/`, `http://` e `https://`) e a prévia que encolhe para caber na coluna | conteúdo pronto em 2026-12-07, `npm run verify` exit 0, aguardando merge (deploy) | correção da sessão do kit de 2026-12-07, conferida no código da 2.4.6 |
 
 ## Critérios por task
 
@@ -2547,3 +2548,19 @@ o lado do acervo: o vocabulário de cada guia e o índice versão 2.
   `probe-production.mjs` passa 19/19 num checkout limpo do mesmo commit.
   `/painel-epico-site/anuncios/` responde 200 com `id="imagem-do-banner"`,
   sem citar as redes, e a introdução do painel também não as cita.
+
+## Checkpoint de 2026-12-07: DOCS-34 (aviso do Destino)
+
+- A sessão do kit conferiu no código da 2.4.6 (`wp/includes/ads/runtime.php`
+  e `model.php` do `epico-base`): o campo do Banner próprio já se chama
+  **Destino** e aceita uma página do site começando com `/` ou um endereço
+  `http://` ou `https://`. Formato e prévia no tamanho do formato não existem
+  na 2.4.6. O aviso do `DOCS-32`, que dizia "Link" e "só https", era
+  inferência deste acervo e estava errado.
+- Novo aviso: na 2.4.6 o Destino aceita `/`, `http://` e `https://`, e Formato
+  e prévia ainda não aparecem. Na próxima versão (sem número nem data), o
+  Destino aceita só páginas do site ou `https://`.
+- A prévia passa a ser descrita com a proporção do formato, encolhendo para
+  caber na coluna dos campos, sem prometer a largura do formato.
+- A sessão do kit avisa quando a próxima versão sair, para o aviso sair do
+  guia.

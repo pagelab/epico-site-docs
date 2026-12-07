@@ -56,10 +56,10 @@ Para trazê-lo de volta, desmarque o campo.
 Use este tipo para uma peça que você mesmo criou, como a divulgação de um
 produto, curso ou parceiro.
 
-O campo **Formato**, a prévia da imagem e o campo **Destino** descritos aqui
-chegam na próxima versão do plugin. Na versão 2.4.6, o Banner próprio não pede
-o formato, e o destino do clique fica no campo **Link**, que aceita só
-endereços com `https://`. Vale seguir os tamanhos de
+Na versão atual do plugin (2.4.6), o **Destino** aceita uma página do site
+começando com `/` ou um endereço `http://` ou `https://`, e os campos
+**Formato** e prévia ainda não aparecem. Na próxima versão, o Destino passa a
+aceitar só páginas do site ou endereços `https://`. Vale seguir os tamanhos de
 [Imagem do banner](#imagem-do-banner) desde já.
 
 - **Formato** é o tamanho da peça e vem antes da imagem. É obrigatório e
@@ -71,7 +71,7 @@ endereços com `https://`. Vale seguir os tamanhos de
   [Imagem do banner](#imagem-do-banner).
 - **Imagem** é a peça principal. Ela precisa ter a mesma proporção do
   formato e pelo menos o tamanho dele. Depois de escolher a imagem, o painel
-  mostra uma prévia com a largura e a proporção do formato.
+  mostra uma prévia com a proporção do formato.
 - **Imagem para celular** é opcional e só aparece nos formatos largos
   (970 × 250, 970 × 90 e 728 × 90), que não cabem no celular. Ela substitui a
   principal em telas estreitas. Nos retângulos esse campo não existe.
@@ -135,8 +135,8 @@ Se a proporção estiver errada ou a imagem for menor que o formato, o anúncio
 fica com **Campos a corrigir** e o painel diz o motivo.
 
 A prévia ajuda a conferir antes de salvar. Depois de escolher a imagem, o
-painel mostra a peça inteira numa caixa com a largura e a proporção do
-formato, por exemplo 728 × 90. Se aparecerem faixas em volta da imagem, a
+painel mostra a peça inteira numa caixa com a proporção do formato, por
+exemplo 728 × 90, que encolhe para caber na coluna dos campos. Se aparecerem faixas em volta da imagem, a
 proporção está errada e a imagem precisa ser refeita. A imagem para celular
 aparece na prévia com 320 px de largura.
 
