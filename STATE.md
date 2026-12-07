@@ -687,12 +687,14 @@ PR #34 integrado por ordem do owner (merge `afc8736`), produção serve `afc8736
 com `id="imagem-do-banner"` e sem as redes. Quando o plugin lançar o Formato, a prévia e o
 Destino, conferir se o aviso de próxima versão do guia pode sair.
 
-**DOCS-34 pronto (07/12/2026, correção da sessão do kit):** o aviso de versão do guia de
+**DOCS-34 concluído (07/12/2026, correção da sessão do kit):** o aviso de versão do guia de
 anúncios dizia que na 2.4.6 o campo era "Link" e aceitava só `https://`, inferência errada.
-Corrigido: na 2.4.6 o Destino aceita `/`, `http://` e `https://`, e Formato e prévia ainda não
-aparecem. A prévia agora é descrita encolhendo para caber na coluna. `npm run verify` exit 0.
-**Próxima ação:** integrar o PR do `DOCS-34`, conferir em produção e, quando a sessão do kit
-avisar que a próxima versão saiu, tirar o aviso do guia.
+Agora diz que na 2.4.6 o Destino aceita `/`, `http://` e `https://`, e que Formato e prévia
+ainda não aparecem. A prévia é descrita encolhendo para caber na coluna. PR #36 integrado com
+confirmação do owner (merge `ea2e1bb`), produção serve `ea2e1bb` e `probe-production.mjs`
+passa 19/19 num checkout limpo do mesmo commit. **Próxima ação deste guia:** quando a sessão
+do kit avisar que a próxima versão do plugin saiu, tirar o aviso de versão de
+`painel-epico-site/anuncios` e conferir em produção.
 
 Fila corrente:
 
