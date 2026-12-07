@@ -51,7 +51,7 @@
 | 41 | `DOCS-32` | P1 | P | Guia do cadastro de anúncios do plugin 2.4.6 (`/painel-epico-site/anuncios/`, seção "Imagem do banner" com âncora fixa `#imagem-do-banner` usada pelo plugin) | concluído em 2026-12-07 (PR #32, merge `25abe94`, produção 19/19) | pedido direto do owner de 2026-12-07 (QA do plugin 2.4.6) |
 | 42 | `DOCS-33` | P1 | P | Guia de anúncios sem as redes de anúncios (AdSense, Google Ad Manager, Taboola, Outbrain, MGID), que não aparecem para ninguém antes de prontas | concluído em 2026-12-07 (PR #34, merge `afc8736`, produção 19/19) | decisão do owner de 2026-12-07, via sessão do kit |
 | 43 | `DOCS-34` | P1 | P | Guia de anúncios: corrigir o aviso de versão do Destino (na 2.4.6 o campo já se chama Destino e aceita `/`, `http://` e `https://`) e a prévia que encolhe para caber na coluna | concluído em 2026-12-07 (PR #36, merge `ea2e1bb`, produção 19/19) | correção da sessão do kit de 2026-12-07, conferida no código da 2.4.6 |
-| 44 | `DOCS-35` | P1 | P | Guia de anúncios no plugin 2.4.7: sem o aviso de versão, Destino e imagens conferidos no próprio campo (aviso com o tamanho enviado e o pedido) e campo Relação no lugar de "Link patrocinado" | em andamento (PR aberto, aguardando merge do owner) | pedido do owner de 2026-12-07, depois da 2.4.7 certificada |
+| 44 | `DOCS-35` | P1 | P | Guia de anúncios no plugin 2.4.7: sem o aviso de versão, Destino e imagens conferidos no próprio campo (aviso com o tamanho enviado e o pedido) e campo Relação no lugar de "Link patrocinado" | concluído em 2026-12-07 (PR #38, merge `a6fd9ad`, produção 19/19) | pedido do owner de 2026-12-07, depois da 2.4.7 certificada |
 
 ## Critérios por task
 
