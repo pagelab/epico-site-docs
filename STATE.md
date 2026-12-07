@@ -667,18 +667,15 @@ PR #30 integrado (merge `66e72bb`), produção serve `66e72bb` e `probe-producti
 novas. Fora daqui: a sessão do kit pode acrescentar as âncoras novas ao mapa
 `tutorial-links.php`.
 
-**DOCS-32 pronto (07/12/2026, pedido direto do owner):** guia
+**DOCS-32 concluído (07/12/2026, pedido direto do owner):** guia
 `/painel-epico-site/anuncios/` do cadastro de anúncios do plugin 2.4.6, com a seção
 "Imagem do banner" (âncora `#imagem-do-banner`, destino fixo do link do campo Imagem no
-plugin, via `tutorial-links.php` do kit). Formatos padrão do guia de tamanhos do Google
-AdSense, por correção do owner. A escolha do local fica para uma próxima versão do plugin,
-sem data. Lacuna "anúncios e AdSense" do `DOCS-16` fechada. Override `miniflare.ws` 8.23.1
-para o advisory high novo do `ws` (GHSA-37g9-w4hg-h9qr), que derrubava o gate no `main`.
-`npm run verify` exit 0 (368 testes, 37 páginas). **Próxima ação:** o owner integra o PR do
-`DOCS-32` no `main`. Depois, rodar `probe-production.mjs` num checkout limpo do commit
-servido (19/19) e conferir que `https://tutoriais.epico.site/painel-epico-site/anuncios/`
-responde 200 com `id="imagem-do-banner"`. Avisar a sessão do kit quando estiver no ar, para
-a sonda do `tutorial-links.php` passar.
+plugin, via `tutorial-links.php` do kit) e formatos padrão do guia de tamanhos do Google
+AdSense. Lacuna "anúncios e AdSense" do `DOCS-16` fechada. Override `miniflare.ws` 8.23.1
+para o advisory high GHSA-37g9-w4hg-h9qr. PR #32 integrado por ordem do owner (merge
+`25abe94`), produção serve `25abe94` e `probe-production.mjs` passa 19/19 num checkout limpo
+do mesmo commit. A página responde 200 com `id="imagem-do-banner"`. Fora daqui: a sonda do
+`tutorial-links.php` do kit já pode passar contra o acervo publicado.
 
 Fila corrente:
 
