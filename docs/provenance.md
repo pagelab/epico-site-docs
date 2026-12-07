@@ -183,3 +183,8 @@ formatos padrão do guia de tamanhos do Google AdSense
 dia, que descartou as dimensões derivadas das larguras do layout. A
 âncora `#imagem-do-banner` é destino do mapa `tutorial-links.php` do kit.
 Nada foi escrito no repositório do kit a partir deste acervo.
+
+Em 2026-12-07, por decisão do owner (`DOCS-33`), as redes de anúncios saíram
+do guia, que passou a cobrir só Banner próprio e Link de afiliado. O campo
+Formato, a prévia e o campo Destino vêm dos commits `23c12c0f` e `b60c9758`
+do kit, descritos pela sessão do kit e ainda não lançados.

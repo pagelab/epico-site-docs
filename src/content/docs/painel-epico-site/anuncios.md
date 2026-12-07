@@ -1,6 +1,6 @@
 ---
 title: Cadastre anúncios no painel
-description: Como cadastrar anúncios no menu Épico Site, com banner próprio, link de afiliado ou código de rede de anúncios, e qual tamanho de imagem usar em cada área do site.
+description: Como cadastrar anúncios no menu Épico Site, com banner próprio ou link de afiliado, e qual tamanho de imagem usar em cada área do site.
 topic: painel-epico-site
 draft: false
 lastReviewed: 2026-12-07
@@ -19,13 +19,6 @@ keywords:
   - "afiliado"
   - "Amazon"
   - "Hotmart"
-  - "AdSense"
-  - "Google AdSense"
-  - "Google Ad Manager"
-  - "Taboola"
-  - "Outbrain"
-  - "MGID"
-  - "aguardando homologação"
   - "anúncio pausado"
   - "link patrocinado"
   - "monetização"
@@ -34,7 +27,7 @@ sidebar:
 ---
 
 O cadastro de anúncios guarda as peças de publicidade do seu site num só
-lugar: banners próprios, links de afiliado e códigos de redes de anúncios.
+lugar: banners próprios e links de afiliado.
 Cada anúncio é um registro próprio, que você cria uma vez e pode pausar ou
 retomar quando quiser.
 
@@ -101,16 +94,6 @@ pelo próprio link.
 - **Imagem** é opcional.
 - **Texto do botão** é o convite ao clique, como "Ver na loja".
 
-### Redes de anúncios
-
-O painel aceita o código oficial de **Google AdSense**, **Google Ad
-Manager**, **Taboola**, **Outbrain** e **MGID**.
-
-1. Cole o código oficial que a rede forneceu.
-2. O painel reconhece a rede e guarda só os identificadores do anúncio. O
-   código colado nunca é salvo.
-3. O anúncio fica **aguardando homologação** e ainda não aparece no site.
-
 ## Estados na lista
 
 Na lista de anúncios, cada registro mostra o estado:
@@ -122,10 +105,9 @@ Na lista de anúncios, cada registro mostra o estado:
 A lista também mostra a prontidão de cada anúncio:
 
 - **Pronto** quer dizer que o anúncio tem o que precisa.
-- **Com pendência** quer dizer que falta algo no cadastro. Abra o anúncio
-  para ver o que completar.
-- **Aguardando homologação** vale para os anúncios de redes, que ainda não
-  aparecem no site.
+- **Campos a corrigir** quer dizer que falta algo ou que um campo está fora
+  da regra, como uma imagem menor que o formato. Abra o anúncio para ver o
+  motivo.
 
 ## Imagem do banner
 

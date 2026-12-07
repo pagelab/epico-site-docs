@@ -671,11 +671,19 @@ novas. Fora daqui: a sessão do kit pode acrescentar as âncoras novas ao mapa
 `/painel-epico-site/anuncios/` do cadastro de anúncios do plugin 2.4.6, com a seção
 "Imagem do banner" (âncora `#imagem-do-banner`, destino fixo do link do campo Imagem no
 plugin, via `tutorial-links.php` do kit) e formatos padrão do guia de tamanhos do Google
-AdSense. Lacuna "anúncios e AdSense" do `DOCS-16` fechada. Override `miniflare.ws` 8.23.1
+AdSense. Lacuna de anúncios do `DOCS-16` coberta (AdSense segue lacuna, ver `DOCS-33`). Override `miniflare.ws` 8.23.1
 para o advisory high GHSA-37g9-w4hg-h9qr. PR #32 integrado por ordem do owner (merge
 `25abe94`), produção serve `25abe94` e `probe-production.mjs` passa 19/19 num checkout limpo
 do mesmo commit. A página responde 200 com `id="imagem-do-banner"`. Fora daqui: a sonda do
 `tutorial-links.php` do kit já pode passar contra o acervo publicado.
+
+**DOCS-33 pronto (07/12/2026, decisão do owner):** o guia de anúncios deixa de falar das
+redes (AdSense, Google Ad Manager, Taboola, Outbrain, MGID), que não aparecem para ninguém
+antes de prontas, e cobre só Banner próprio e Link de afiliado, com prontidão **Pronto** e
+**Campos a corrigir**. `adsense` voltou às lacunas do teste adversarial. O PR #33 já tinha
+levado ao ar o campo Formato, a prévia e o Destino (merge `08079bb`, produção 19/19).
+`npm run verify` exit 0. **Próxima ação:** integrar o PR do `DOCS-33` e conferir em produção
+que `/painel-epico-site/anuncios/` não cita mais as redes e mantém `id="imagem-do-banner"`.
 
 Fila corrente:
 
@@ -693,7 +701,7 @@ do relatório de QA.
 Decisões de conteúdo do owner, abertas pelo `DOCS-16` (nenhuma vira keyword de
 guia vizinho): (1) lacunas sem guia: pagamento por boleto, Pix, cartão ou
 parcelamento; SSL e HTTPS; senha do painel; velocidade do site; e-mail
-profissional. A lacuna de anúncios e AdSense foi fechada pelo `DOCS-32` em 2026-12-07. O guia `configuracoes-do-blog` foi concluído
+profissional; AdSense e redes de anúncios. Anúncios próprios e de afiliado ganharam guia no `DOCS-32`, e as redes saíram dele no `DOCS-33`. O guia `configuracoes-do-blog` foi concluído
 em 2026-10-24. O follow-up anterior do `PANEL-01B` está resolvido: o commit
 `fad1c2f` é ancestral do `main` do plugin e a seção 5 da sonda imprime OK
 para CORS, JSON, versão, chaves, áreas e tamanho do índice.

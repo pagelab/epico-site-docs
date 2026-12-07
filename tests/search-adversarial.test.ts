@@ -515,8 +515,7 @@ describe('adversarial: vocabulário editorial no artefato real (DOCS-16)', () =>
 		['website offline', '/dominio-e-publicacao/conecte-seu-dominio/'],
 		['meu site caiu', '/dominio-e-publicacao/conecte-seu-dominio/'],
 		['download', '/licencas-e-downloads/'],
-		// Lacuna "anúncios e AdSense" do DOCS-16 fechada pelo DOCS-32.
-		['adsense', '/painel-epico-site/anuncios/'],
+		// Anúncios ganharam guia no DOCS-32. Redes como o AdSense seguem lacuna.
 		['anúncios', '/painel-epico-site/anuncios/'],
 	])('a busca de /busca/ põe o guia certo em primeiro: %j → %s', (query, url) => {
 		const entries = validateSearchIndexPayload(JSON.parse(artifact));
@@ -533,7 +532,7 @@ describe('adversarial: vocabulário editorial no artefato real (DOCS-16)', () =>
 	// buscas (esta e a do painel) mostram os guias de cancelamento. "pix" também,
 	// porque é prefixo de "pixel". São falsos positivos compartilhados, mantidos
 	// para as buscas concordarem (ver checkpoint do DOCS-17).
-	it.each(['boleto', 'ssl', 'https', 'cadeado', 'velocidade', 'esqueci a senha', 'certificado ssl', 'site lento'])(
+	it.each(['boleto', 'ssl', 'https', 'cadeado', 'adsense', 'velocidade', 'esqueci a senha', 'certificado ssl', 'site lento'])(
 		'lacuna editorial %j não é apontada para o guia mais próximo',
 		(query) => {
 			const entries = validateSearchIndexPayload(JSON.parse(artifact));
