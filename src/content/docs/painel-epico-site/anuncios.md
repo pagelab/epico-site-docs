@@ -63,10 +63,20 @@ Para trazê-lo de volta, desmarque o campo.
 Use este tipo para uma peça que você mesmo criou, como a divulgação de um
 produto, curso ou parceiro.
 
-- **Imagem** é a peça principal. Veja os tamanhos recomendados em
-  [Imagem do banner](#imagem-do-banner).
-- **Imagem para celular** é opcional e substitui a principal em telas
-  estreitas.
+O campo **Formato** chega na próxima versão do plugin. Até lá, o Banner
+próprio não pede o formato, mas vale seguir os tamanhos de
+[Imagem do banner](#imagem-do-banner) desde já.
+
+- **Formato** é o tamanho da peça e vem antes da imagem. É obrigatório e
+  tem seis opções: Billboard 970 × 250, Large Leaderboard 970 × 90,
+  Leaderboard 728 × 90, Large Rectangle 336 × 280, Medium Rectangle 300 × 250
+  e Half Page 300 × 600. A descrição do campo diz qual usar em cada área, como
+  em [Imagem do banner](#imagem-do-banner).
+- **Imagem** é a peça principal. Ela precisa ter a mesma proporção do
+  formato e pelo menos o tamanho dele.
+- **Imagem para celular** é opcional e só aparece nos formatos largos
+  (970 × 250, 970 × 90 e 728 × 90), que não cabem no celular. Ela substitui a
+  principal em telas estreitas. Nos retângulos esse campo não existe.
 - **Texto alternativo** descreve a imagem para leitores de tela e
   buscadores, com até 160 caracteres.
 - **Link** é o endereço de destino do clique e precisa começar com
@@ -118,23 +128,28 @@ O formato certo depende da área onde o anúncio vai aparecer.
 
 | Área | Formato recomendado |
 | --- | --- |
-| Topo e final das páginas do blog | Billboard 970 × 250 px ou Leaderboard 728 × 90 px |
+| Topo e final das páginas do blog | Billboard 970 × 250 px, Large Leaderboard 970 × 90 px ou Leaderboard 728 × 90 px |
 | Dentro do artigo, após o cabeçalho, no meio do texto e no fim | Medium Rectangle 300 × 250 px ou Large Rectangle 336 × 280 px |
 | Célula da grade de posts | Medium Rectangle 300 × 250 px ou Large Rectangle 336 × 280 px |
 | Barra lateral | Half Page 300 × 600 px |
-| Imagem para celular, opcional | Large Mobile 320 × 100 px ou Mobile 320 × 50 px |
+| Imagem para celular, só nos formatos largos | Large Mobile 320 × 100 px ou Mobile 320 × 50 px |
 
 Segundo o Google, o 300 × 250 px funciona bem dentro do texto e no fim do
-artigo. A imagem para celular é opcional e substitui a principal em telas
-estreitas. Ela é mais útil para os formatos largos, como o Billboard e o
-Leaderboard.
+artigo.
+
+A imagem principal precisa ter a mesma proporção do formato escolhido e pelo
+menos o tamanho dele. O dobro deixa a peça nítida em telas de alta densidade.
+Para um 300 × 250 px, por exemplo, envie 600 × 500 px. A imagem para celular
+segue a mesma regra, com pelo menos 320 × 100 px ou 320 × 50 px.
+
+Se a proporção estiver errada ou a imagem for menor que o formato, o anúncio
+fica com **Campos a corrigir** e o painel diz o motivo.
+
+Na lista de anúncios, o tamanho aparece ao lado do tipo, por exemplo
+**Banner próprio (300 × 250)**.
 
 Dicas para uma boa peça:
 
-- Escolha um formato por anúncio.
-- Envie a imagem no dobro do tamanho, mantendo a proporção, para ela ficar
-  nítida em telas de alta densidade. Para um 300 × 250 px, por exemplo, envie
-  600 × 500 px.
 - Use JPG, PNG ou WebP.
 - Escreva o texto dentro da imagem grande o bastante para ler no celular.
 - No texto alternativo, descreva a oferta e o destino do clique, como

@@ -2511,3 +2511,10 @@ o lado do acervo: o vocabulário de cada guia e o índice versão 2.
   com o dist). `/painel-epico-site/anuncios/` responde 200 com
   `id="imagem-do-banner"`, a introdução do painel tem o link e o índice tem a
   entrada.
+- Atualização do mesmo dia, pedido do owner via sessão do kit: o Banner
+  próprio ganhou o campo **Formato** (commit `23c12c0f` do kit, ainda não
+  lançado). O guia descreve o campo, a regra de proporção e tamanho mínimo da
+  imagem, o estado "Campos a corrigir", a imagem para celular só nos formatos
+  largos e o tamanho na lista, e avisa que o campo chega na próxima versão.
+  Large Leaderboard 970 × 90 entrou na linha do topo e final. Título e âncora
+  `#imagem-do-banner` mantidos.
