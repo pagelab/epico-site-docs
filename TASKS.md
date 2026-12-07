@@ -49,6 +49,7 @@
 | 39 | `DOCS-30` | P1 | P | Tutoriais de Ofertas (`/painel-epico-site/ofertas/`) e da Caixa flutuante (`/editar-seu-site/caixa-flutuante/`) com passo a passo de criar, personalizar e inserir | concluído em 2026-11-30 (PR #28, merge `302e936`, produção 19/19) | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
 | 40 | `DOCS-31` | P1 | P | Atualizar os guias do painel do plugin 2.0.19 para o 2.2.15 (SEO, Blog, Recursos, Identidade visual, Publicação, Gerenciamento, Captura, Cabeçalho e rodapé, Suporte) | concluído em 2026-11-30 (PR #30, merge `66e72bb`, produção 19/19) | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
 | 41 | `DOCS-32` | P1 | P | Guia do cadastro de anúncios do plugin 2.4.6 (`/painel-epico-site/anuncios/`, seção "Imagem do banner" com âncora fixa `#imagem-do-banner` usada pelo plugin) | concluído em 2026-12-07 (PR #32, merge `25abe94`, produção 19/19) | pedido direto do owner de 2026-12-07 (QA do plugin 2.4.6) |
+| 42 | `DOCS-33` | P1 | P | Guia de anúncios sem as redes de anúncios (AdSense, Google Ad Manager, Taboola, Outbrain, MGID), que não aparecem para ninguém antes de prontas | conteúdo pronto em 2026-12-07, `npm run verify` exit 0, aguardando merge (deploy) | decisão do owner de 2026-12-07, via sessão do kit |
 
 ## Critérios por task
 
@@ -2525,3 +2526,19 @@ o lado do acervo: o vocabulário de cada guia e o índice versão 2.
   errada, celular com 320 px) e o campo **Destino** no lugar de Link
   (página do site com `/` ou endereço com `https://`, `http://` deixa o
   anúncio com "Campos a corrigir"). O aviso de próxima versão cita os três.
+
+## Checkpoint de 2026-12-07: DOCS-33 (anúncios sem redes)
+
+- Decisão do owner: os anúncios de rede não aparecem para ninguém antes de
+  prontos, então o guia público não fala deles. Saíram de
+  `painel-epico-site/anuncios` a seção de redes, as menções a AdSense,
+  Google Ad Manager, Taboola, Outbrain, MGID e homologação, e as keywords
+  dessas redes. O guia cobre só Banner próprio e Link de afiliado. A
+  citação ao guia de tamanhos do Google AdSense fica como fonte dos formatos.
+- Prontidão citada no guia: **Pronto** e **Campos a corrigir** (no lugar de
+  "com pendência"). A introdução do painel deixou de citar redes.
+- A lacuna editorial do `DOCS-16` volta a valer para o AdSense: `adsense`
+  voltou à lista de lacunas de `tests/search-adversarial.test.ts`, e
+  `anúncios` segue apontando para `/painel-epico-site/anuncios/`.
+- O que o `DOCS-32` registrou sobre redes e sobre a lacuna fechada fica
+  superado por este checkpoint.

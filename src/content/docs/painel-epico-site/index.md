@@ -86,8 +86,8 @@ A tela **Ofertas** guarda cartões de chamada reutilizáveis para produtos,
 serviços ou materiais, que você insere em posts e páginas com o bloco
 **Oferta**. Veja [Crie ofertas e mostre nos posts](/painel-epico-site/ofertas/).
 
-A tela **Anúncios** cadastra banners próprios, links de afiliado e códigos de
-redes de anúncios, com os tamanhos de imagem recomendados para cada área.
+A tela **Anúncios** cadastra banners próprios e links de afiliado, com os
+tamanhos de imagem recomendados para cada área.
 Veja [Cadastre anúncios no painel](/painel-epico-site/anuncios/).
 
 O menu também traz o submenu **Licença**, que
