@@ -56,12 +56,6 @@ Para trazê-lo de volta, desmarque o campo.
 Use este tipo para uma peça que você mesmo criou, como a divulgação de um
 produto, curso ou parceiro.
 
-Na versão atual do plugin (2.4.6), o **Destino** aceita uma página do site
-começando com `/` ou um endereço `http://` ou `https://`, e os campos
-**Formato** e prévia ainda não aparecem. Na próxima versão, o Destino passa a
-aceitar só páginas do site ou endereços `https://`. Vale seguir os tamanhos de
-[Imagem do banner](#imagem-do-banner) desde já.
-
 - **Formato** é o tamanho da peça e vem antes da imagem. É obrigatório e
   tem seis opções: Billboard 970 × 250, Large Leaderboard 970 × 90,
   Leaderboard 728 × 90, Large Rectangle 336 × 280, Medium Rectangle 300 × 250
@@ -71,7 +65,8 @@ aceitar só páginas do site ou endereços `https://`. Vale seguir os tamanhos d
   [Imagem do banner](#imagem-do-banner).
 - **Imagem** é a peça principal. Ela precisa ter a mesma proporção do
   formato e pelo menos o tamanho dele. Depois de escolher a imagem, o painel
-  mostra uma prévia com a proporção do formato.
+  mostra uma prévia com a proporção do formato e avisa logo abaixo dela se a
+  imagem não servir.
 - **Imagem para celular** é opcional e só aparece nos formatos largos
   (970 × 250, 970 × 90 e 728 × 90), que não cabem no celular. Ela substitui a
   principal em telas estreitas. Nos retângulos esse campo não existe.
@@ -79,10 +74,12 @@ aceitar só páginas do site ou endereços `https://`. Vale seguir os tamanhos d
   buscadores, com até 160 caracteres.
 - **Destino** é para onde o clique leva. Pode ser uma página do próprio
   site, começando com `/`, como `/curso`, ou um endereço completo, começando
-  com `https://`. Um endereço com `http://` deixa o anúncio com **Campos a
-  corrigir** e fora do site.
-- **Link patrocinado** marca o link como patrocinado, como pedem os
-  buscadores para links pagos.
+  com `https://`. O painel confere o endereço no próprio campo. Se ele
+  começar com `http://` ou tiver espaços, a mensagem aparece abaixo do campo e
+  o anúncio só pode ser salvo depois da correção.
+- **Relação** diz se o banner é **Publicidade paga** ou um **Produto
+  próprio**. A publicidade paga aparece com o rótulo **Publicidade** e um link
+  patrocinado, como pedem os buscadores para links pagos.
 
 ### Link de afiliado
 
@@ -131,13 +128,18 @@ menos o tamanho dele. O dobro deixa a peça nítida em telas de alta densidade.
 Para um 300 × 250 px, por exemplo, envie 600 × 500 px. A imagem para celular
 segue a mesma regra, com pelo menos 320 × 100 px ou 320 × 50 px.
 
-Se a proporção estiver errada ou a imagem for menor que o formato, o anúncio
-fica com **Campos a corrigir** e o painel diz o motivo.
+Se a proporção estiver errada ou a imagem for menor que o formato, o painel
+avisa logo abaixo da prévia, antes de salvar. A mensagem diz o tamanho da
+imagem enviada e o tamanho pedido pelo formato, por exemplo "A imagem tem
+940 × 250 px e o formato Billboard pede 970 × 250 px". A imagem para celular
+tem o mesmo aviso. Enquanto a imagem não for trocada, o anúncio fica com
+**Campos a corrigir** e fora do site.
 
 A prévia ajuda a conferir antes de salvar. Depois de escolher a imagem, o
 painel mostra a peça inteira numa caixa com a proporção do formato, por
-exemplo 728 × 90, que encolhe para caber na coluna dos campos. Se aparecerem faixas em volta da imagem, a
-proporção está errada e a imagem precisa ser refeita. A imagem para celular
+exemplo 728 × 90, que encolhe para caber na coluna dos campos. Se aparecerem
+faixas em volta da imagem, a proporção está errada e a imagem precisa ser
+refeita. A imagem para celular
 aparece na prévia com 320 px de largura.
 
 Na lista de anúncios, o tamanho aparece ao lado do tipo, por exemplo
@@ -149,8 +151,8 @@ Dicas para uma boa peça:
 - Escreva o texto dentro da imagem grande o bastante para ler no celular.
 - No texto alternativo, descreva a oferta e o destino do clique, como
   "Curso de fotografia com 20% de desconto na loja parceira".
-- Você não precisa escrever "Publicidade" na imagem. O site marca a peça
-  como **Publicidade**.
+- Você não precisa escrever "Publicidade" na imagem. Na publicidade paga, o
+  site marca a peça como **Publicidade**.
 
 ## Próximos passos
 

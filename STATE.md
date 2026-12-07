@@ -696,6 +696,14 @@ passa 19/19 num checkout limpo do mesmo commit. **Próxima ação deste guia:** 
 do kit avisar que a próxima versão do plugin saiu, tirar o aviso de versão de
 `painel-epico-site/anuncios` e conferir em produção.
 
+**DOCS-35 em andamento (07/12/2026, pedido do owner):** a 2.4.7 do plugin saiu certificada.
+O guia de anúncios perde o aviso de versão e passa a descrever os avisos no próprio campo:
+Destino com `http://` ou espaço impede salvar, e imagem e imagem para celular mostram abaixo da
+prévia o tamanho enviado e o pedido pelo formato. O item "Link patrocinado" virou **Relação**
+(Publicidade paga ou Produto próprio), como no plugin. **Próxima ação:** com o merge do PR
+confirmado pelo owner, conferir em produção (`probe-production.mjs` e a página sem o aviso de
+versão) e marcar o DOCS-35 como concluído.
+
 Fila corrente:
 
 Próxima ação deste acervo: decidir a área e o slug de um tutorial público para
