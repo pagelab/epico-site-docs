@@ -1,0 +1,148 @@
+---
+title: Cadastre anúncios no painel
+description: Como cadastrar anúncios no menu Épico Site, com banner próprio, link de afiliado ou código de rede de anúncios, e qual tamanho de imagem usar em cada área do site.
+topic: painel-epico-site
+draft: false
+lastReviewed: 2026-12-07
+keywords:
+  - "anúncios"
+  - "anuncio"
+  - "novo anúncio"
+  - "cadastro de anúncios"
+  - "banner"
+  - "banner próprio"
+  - "imagem do banner"
+  - "tamanho do banner"
+  - "dimensões do banner"
+  - "publicidade"
+  - "link de afiliado"
+  - "afiliado"
+  - "Amazon"
+  - "Hotmart"
+  - "AdSense"
+  - "Google AdSense"
+  - "Google Ad Manager"
+  - "Taboola"
+  - "Outbrain"
+  - "MGID"
+  - "aguardando homologação"
+  - "anúncio pausado"
+  - "link patrocinado"
+  - "monetização"
+sidebar:
+  order: 7.6
+---
+
+O cadastro de anúncios guarda as peças de publicidade do seu site num só
+lugar: banners próprios, links de afiliado e códigos de redes de anúncios.
+Cada anúncio é um registro próprio, que você cria uma vez e pode pausar ou
+retomar quando quiser.
+
+Nesta versão do plugin você cadastra e prepara os anúncios. A escolha do
+local, que associa um anúncio a uma área do blog ou do artigo, chega numa
+próxima versão.
+
+## Onde fica o cadastro
+
+1. No WordPress, abra **Épico Site → Anúncios**. A lista mostra todos os
+   anúncios cadastrados.
+2. Para criar um, clique em **Novo anúncio**.
+3. Dê um **título interno** ao anúncio. Esse nome aparece só no painel, para
+   você reconhecer o anúncio na lista. O visitante não o vê.
+4. Escolha o **tipo** do anúncio e preencha os campos desse tipo, descritos a
+   seguir.
+
+Cada anúncio tem também o campo **Pausado**. Um anúncio pausado continua no
+cadastro, com tudo o que você preencheu, e sai do site na próxima publicação.
+Para trazê-lo de volta, desmarque o campo.
+
+## Tipos de anúncio
+
+### Banner próprio
+
+Use este tipo para uma peça que você mesmo criou, como a divulgação de um
+produto, curso ou parceiro.
+
+- **Imagem** é a peça principal. Veja os tamanhos recomendados em
+  [Imagem do banner](#imagem-do-banner).
+- **Imagem para celular** é opcional e substitui a principal em telas
+  estreitas.
+- **Texto alternativo** descreve a imagem para leitores de tela e
+  buscadores, com até 160 caracteres.
+- **Link** é o endereço de destino do clique e precisa começar com
+  `https://`.
+- **Link patrocinado** marca o link como patrocinado, como pedem os
+  buscadores para links pagos.
+
+### Link de afiliado
+
+Use este tipo para divulgar um produto da **Amazon Brasil** ou da
+**Hotmart**. Você cola o link de afiliado e o painel reconhece o programa
+pelo próprio link.
+
+- **Título** e **texto** apresentam o produto.
+- **Imagem** é opcional.
+- **Texto do botão** é o convite ao clique, como "Ver na loja".
+
+### Redes de anúncios
+
+O painel aceita o código oficial de **Google AdSense**, **Google Ad
+Manager**, **Taboola**, **Outbrain** e **MGID**.
+
+1. Cole o código oficial que a rede forneceu.
+2. O painel reconhece a rede e guarda só os identificadores do anúncio. O
+   código colado nunca é salvo.
+3. O anúncio fica **aguardando homologação** e ainda não aparece no site.
+
+## Estados na lista
+
+Na lista de anúncios, cada registro mostra o estado:
+
+- **Rascunho** é um anúncio que ainda não foi publicado no cadastro.
+- **Ativo** é um anúncio publicado e não pausado.
+- **Pausado** é um anúncio guardado que sai do site na próxima publicação.
+
+A lista também mostra a prontidão de cada anúncio:
+
+- **Pronto** quer dizer que o anúncio tem o que precisa.
+- **Com pendência** quer dizer que falta algo no cadastro. Abra o anúncio
+  para ver o que completar.
+- **Aguardando homologação** vale para os anúncios de redes, que ainda não
+  aparecem no site.
+
+## Imagem do banner
+
+Use os formatos padrão do mercado, os mesmos do
+[guia de tamanhos de anúncios do Google AdSense](https://support.google.com/adsense/answer/6002621).
+O formato certo depende da área onde o anúncio vai aparecer.
+
+| Área | Formato recomendado |
+| --- | --- |
+| Topo e final das páginas do blog | Billboard 970 × 250 px ou Leaderboard 728 × 90 px |
+| Dentro do artigo, após o cabeçalho, no meio do texto e no fim | Medium Rectangle 300 × 250 px ou Large Rectangle 336 × 280 px |
+| Célula da grade de posts | Medium Rectangle 300 × 250 px ou Large Rectangle 336 × 280 px |
+| Barra lateral | Half Page 300 × 600 px |
+| Imagem para celular, opcional | Large Mobile 320 × 100 px ou Mobile 320 × 50 px |
+
+Segundo o Google, o 300 × 250 px funciona bem dentro do texto e no fim do
+artigo. A imagem para celular é opcional e substitui a principal em telas
+estreitas. Ela é mais útil para os formatos largos, como o Billboard e o
+Leaderboard.
+
+Dicas para uma boa peça:
+
+- Escolha um formato por anúncio.
+- Envie a imagem no dobro do tamanho, mantendo a proporção, para ela ficar
+  nítida em telas de alta densidade. Para um 300 × 250 px, por exemplo, envie
+  600 × 500 px.
+- Use JPG, PNG ou WebP.
+- Escreva o texto dentro da imagem grande o bastante para ler no celular.
+- No texto alternativo, descreva a oferta e o destino do clique, como
+  "Curso de fotografia com 20% de desconto na loja parceira".
+- Você não precisa escrever "Publicidade" na imagem. O site marca a peça
+  como **Publicidade**.
+
+## Próximos passos
+
+Para divulgar um produto dentro de um post, com título, imagem e botões, veja
+também [Crie ofertas e mostre nos posts](/painel-epico-site/ofertas/).

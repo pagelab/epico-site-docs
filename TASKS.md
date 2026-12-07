@@ -48,6 +48,7 @@
 | 38 | `DOCS-29` | P1 | P | Guia de operação do dia a dia em Primeiros passos (headless, tempo de publicação, recursos do plugin, sobrescrita no editor, plugins e blocos permitidos) | concluído em 2026-11-30 (PR #26, merge `a7cef9b`, produção 19/19) | ordem direta do owner de 2026-11-30 |
 | 39 | `DOCS-30` | P1 | P | Tutoriais de Ofertas (`/painel-epico-site/ofertas/`) e da Caixa flutuante (`/editar-seu-site/caixa-flutuante/`) com passo a passo de criar, personalizar e inserir | concluído em 2026-11-30 (PR #28, merge `302e936`, produção 19/19) | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
 | 40 | `DOCS-31` | P1 | P | Atualizar os guias do painel do plugin 2.0.19 para o 2.2.15 (SEO, Blog, Recursos, Identidade visual, Publicação, Gerenciamento, Captura, Cabeçalho e rodapé, Suporte) | concluído em 2026-11-30 (PR #30, merge `66e72bb`, produção 19/19) | ordem direta do owner de 2026-11-30, lacuna vista no `DOCS-29` |
+| 41 | `DOCS-32` | P1 | P | Guia do cadastro de anúncios do plugin 2.4.6 (`/painel-epico-site/anuncios/`, seção "Imagem do banner" com âncora fixa `#imagem-do-banner` usada pelo plugin) | conteúdo pronto em 2026-12-07, `npm run verify` exit 0 (368 testes, 37 páginas), aguardando merge do PR pelo owner (deploy) | pedido direto do owner de 2026-12-07 (QA do plugin 2.4.6) |
 
 ## Critérios por task
 
@@ -2471,3 +2472,35 @@ o lado do acervo: o vocabulário de cada guia e o índice versão 2.
   `66e72bb`). Produção serve `66e72bb` pelo Workers Builds, e
   `probe-production.mjs` passa 19/19 num checkout limpo do mesmo commit. As
   dez páginas alteradas respondem 200 com as seções novas.
+
+## Checkpoint de 2026-12-07: DOCS-32 (Anúncios)
+
+- Pedido direto do owner, no QA do cadastro de anúncios do plugin 2.4.6: o
+  campo Imagem do Banner próprio aponta para um tutorial com as dimensões por
+  área.
+- `/painel-epico-site/anuncios/` (ordem 7.6): onde fica o cadastro, título
+  interno, tipo e campo Pausado, os tipos Banner próprio, Link de afiliado
+  (Amazon Brasil e Hotmart) e redes (AdSense, Google Ad Manager, Taboola,
+  Outbrain, MGID, aguardando homologação, código colado nunca salvo), estados
+  e prontidão na lista, e a seção "Imagem do banner" com os formatos padrão do guia de
+  tamanhos do Google AdSense (Billboard, Leaderboard, Medium e Large
+  Rectangle, Half Page, Large Mobile e Mobile), por correção do owner que
+  descartou as dimensões derivadas do layout.
+- Endereço fixo: o plugin linka para
+  `/painel-epico-site/anuncios/#imagem-do-banner`. Título e slug da seção não
+  mudam sem avisar a sessão do kit (mapa `tutorial-links.php` e sonda).
+- A escolha do local chega numa próxima versão do plugin. O guia diz isso sem
+  descrever a tela nem dar data.
+- A lacuna editorial "anúncios e AdSense" do `DOCS-16` fica fechada:
+  `adsense` saiu da lista de lacunas de `tests/search-adversarial.test.ts` e
+  entrou nas buscas que põem o guia certo em primeiro, com `anúncios`.
+- A keyword `anuncio` saiu de Ofertas e foi para Anúncios. Link a partir da
+  introdução do painel. Proveniência em `docs/provenance.md`.
+- Gate de dependências: um advisory high novo do `ws` 8.21.0
+  (GHSA-37g9-w4hg-h9qr, via `wrangler` → `miniflare`) derrubava o `verify` já
+  no `main`. Corrigido com o override `miniflare.ws` 8.23.1, no mesmo padrão
+  do `miniflare.undici`, sem exceção nova. Sobram só os 4 low do `katex`, já
+  aceitos.
+- `npm run verify` exit 0 depois de `npm ci` limpo (368 testes, 37 páginas).
+  No build, `dist/painel-epico-site/anuncios/index.html` tem
+  `<h2 id="imagem-do-banner">` e o link para o guia do Google.
