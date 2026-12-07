@@ -25,7 +25,6 @@ keywords:
   - "excluir oferta"
   - "oferta não aparece"
   - "oferta de produto"
-  - "anuncio"
 sidebar:
   order: 7.5
 ---

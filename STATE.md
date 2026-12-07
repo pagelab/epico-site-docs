@@ -667,6 +667,19 @@ PR #30 integrado (merge `66e72bb`), produção serve `66e72bb` e `probe-producti
 novas. Fora daqui: a sessão do kit pode acrescentar as âncoras novas ao mapa
 `tutorial-links.php`.
 
+**DOCS-32 pronto (07/12/2026, pedido direto do owner):** guia
+`/painel-epico-site/anuncios/` do cadastro de anúncios do plugin 2.4.6, com a seção
+"Imagem do banner" (âncora `#imagem-do-banner`, destino fixo do link do campo Imagem no
+plugin, via `tutorial-links.php` do kit). Formatos padrão do guia de tamanhos do Google
+AdSense, por correção do owner. A escolha do local fica para uma próxima versão do plugin,
+sem data. Lacuna "anúncios e AdSense" do `DOCS-16` fechada. Override `miniflare.ws` 8.23.1
+para o advisory high novo do `ws` (GHSA-37g9-w4hg-h9qr), que derrubava o gate no `main`.
+`npm run verify` exit 0 (368 testes, 37 páginas). **Próxima ação:** o owner integra o PR do
+`DOCS-32` no `main`. Depois, rodar `probe-production.mjs` num checkout limpo do commit
+servido (19/19) e conferir que `https://tutoriais.epico.site/painel-epico-site/anuncios/`
+responde 200 com `id="imagem-do-banner"`. Avisar a sessão do kit quando estiver no ar, para
+a sonda do `tutorial-links.php` passar.
+
 Fila corrente:
 
 Próxima ação deste acervo: decidir a área e o slug de um tutorial público para
@@ -683,7 +696,7 @@ do relatório de QA.
 Decisões de conteúdo do owner, abertas pelo `DOCS-16` (nenhuma vira keyword de
 guia vizinho): (1) lacunas sem guia: pagamento por boleto, Pix, cartão ou
 parcelamento; SSL e HTTPS; senha do painel; velocidade do site; e-mail
-profissional; anúncios e AdSense. O guia `configuracoes-do-blog` foi concluído
+profissional. A lacuna de anúncios e AdSense foi fechada pelo `DOCS-32` em 2026-12-07. O guia `configuracoes-do-blog` foi concluído
 em 2026-10-24. O follow-up anterior do `PANEL-01B` está resolvido: o commit
 `fad1c2f` é ancestral do `main` do plugin e a seção 5 da sonda imprime OK
 para CORS, JSON, versão, chaves, áreas e tamanho do índice.

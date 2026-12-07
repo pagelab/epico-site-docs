@@ -47,6 +47,7 @@ texto voltado ao cliente. Nada além disso é reescrito sem registro.
 | (sem origem) | n/a | [`primeiros-passos/operacao-do-dia-a-dia`](../src/content/docs/primeiros-passos/operacao-do-dia-a-dia.md) | `DOCS-29` | conteúdo novo em 2026-11-30 |
 | (sem origem) | n/a | [`painel-epico-site/ofertas`](../src/content/docs/painel-epico-site/ofertas.md) | `DOCS-30` | conteúdo novo em 2026-11-30 |
 | (sem origem) | n/a | [`editar-seu-site/caixa-flutuante`](../src/content/docs/editar-seu-site/caixa-flutuante.md) | `DOCS-30` | conteúdo novo em 2026-11-30 |
+| (sem origem) | n/a | [`painel-epico-site/anuncios`](../src/content/docs/painel-epico-site/anuncios.md) | `DOCS-32` | conteúdo novo em 2026-12-07 |
 
 O slug de `01-entenda-o-novo-formato.md` perdeu a palavra "novo" porque slugs
 publicados são permanentes e não carregam referência temporal. O prefixo
@@ -170,3 +171,15 @@ Cabeçalho e rodapé, Suporte e licença, a introdução do painel e o guia do d
 a dia. A matriz de mudanças e os limites ficam em
 `qa-painel-tutoriais-2026-11-30.md`. Nada foi escrito no repositório do kit a
 partir deste acervo.
+
+## Anúncios (DOCS-32)
+
+O guia `painel-epico-site/anuncios` foi escrito em 2026-12-07 por pedido
+direto do owner, a partir do QA do cadastro de anúncios do plugin Épico Site
+2.4.6 (kit `epico-base`, release certificada em 2026-12-07), com o conteúdo
+repassado pela sessão do kit. Os formatos da seção "Imagem do banner" são os
+formatos padrão do guia de tamanhos do Google AdSense
+(support.google.com/adsense/answer/6002621), por correção do owner no mesmo
+dia, que descartou as dimensões derivadas das larguras do layout. A
+âncora `#imagem-do-banner` é destino do mapa `tutorial-links.php` do kit.
+Nada foi escrito no repositório do kit a partir deste acervo.
